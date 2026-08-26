@@ -192,7 +192,7 @@
       <div class="relative max-w-md mx-auto lg:max-w-none" data-reveal>
         <span class="absolute -inset-6 rounded-[2rem] opacity-40 pointer-events-none" style="background:linear-gradient(135deg,#7C5CFF,#4F8CFF); filter:blur(60px);"></span>
         <div class="relative rounded-3xl overflow-hidden border border-line bg-surface">
-          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnAPCdCL3_3WPM0nvlAahWBcCOei0zFy2FmJtElbxYcmhY96PxHAwnzSc_T-KTYt2k2a2vrR7uLsRLNLsGeJt8nAdT62dFC-NeH97NKLqQhNIMj09C9C308pUTNHjbiQ-rEdAtTN8RuTOP70XkECjMrDELDR7ssQcBi6hwOlkrTgm8y6R6lE06PzF5HEuW/w582-h582/fgl.png"
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVH4BbYkPebnrzo8LRS7I0XM5waLsdelN8_0HnoFJHEkbB3PiJ4_w25rLtzXf16_HInMll_E3-57igcGLT3c_TH5gf8-8D5b5HlLQxOzxbOk0jTDtX2M6zq03TpGZJL1Z_OASx-0FKf1w2ov0ITgr8PT_8uOQLC6Vz8rc82iu1BdYCO_tqQVRcYWpgvbP3/w573-h573/dENNYs.png"
                alt="Den Mark Quibol"
                class="w-full aspect-square object-cover" />
           <div class="absolute inset-x-0 bottom-0 p-5 pt-16 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
@@ -208,7 +208,7 @@
         <span class="eyebrow">Behind the systems</span>
         <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] leading-tight">The builder</h2>
         <p class="text-xl lg:text-2xl leading-relaxed text-ink font-display font-medium">
-          I'm Den Mark Quibol — I design the systems that connect your marketing, CRM, AI, and calendar into one seamless revenue engine.
+          I'm Den Mark Quibol — I design and build the automation layer that sits between a business's ads and its calendar.
         </p>
         <p class="text-muted leading-relaxed max-w-2xl">
           Most businesses don't lose deals because their traffic is bad. They lose them in the gap between a lead raising their hand and someone actually following up. I close that gap — with funnels, CRM pipelines, and follow-up sequences built inside GoHighLevel that run whether or not anyone's watching.
@@ -262,24 +262,35 @@
   <!-- ===================== SERVICES — tabbed showcase of real builds ===================== -->
   <section id="services" class="relative py-28 border-t border-line">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="max-w-2xl mb-12" data-reveal>
+      <div class="max-w-2xl mb-16" data-reveal>
         <span class="eyebrow">What I build</span>
         <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">A look inside the systems I build</h2>
         <p class="mt-5 text-muted leading-relaxed">Real funnels, automations, and email sequences built inside GoHighLevel — not mockups.</p>
       </div>
 
-      <div id="tab-buttons" role="tablist" aria-label="Service categories" class="flex flex-wrap gap-3 mb-10" data-reveal></div>
-
-      <div id="panel-funnel" role="tabpanel" aria-labelledby="tab-btn-funnel">
+      <div class="mb-20" data-reveal>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-funnel-dollar text-xs"></i></span>
+          <h3 class="font-display font-semibold text-xl">Funnel Design</h3>
+        </div>
         <p id="funnel-desc" class="text-muted leading-relaxed max-w-3xl mb-8"></p>
-        <div id="funnel-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-5"></div>
+        <div id="funnel-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5"></div>
       </div>
 
-      <div id="panel-workflows" role="tabpanel" aria-labelledby="tab-btn-workflows" class="hidden">
+      <div class="mb-20" data-reveal>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-diagram-project text-xs"></i></span>
+          <h3 class="font-display font-semibold text-xl">Workflows &amp; Automations</h3>
+        </div>
+        <p class="text-muted leading-relaxed max-w-3xl mb-8">Automated sequences that respond to leads, alert the team, and keep pipelines moving without manual work.</p>
         <div id="workflows-tab-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
       </div>
 
-      <div id="panel-email" role="tabpanel" aria-labelledby="tab-btn-email" class="hidden">
+      <div data-reveal>
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-envelope-open-text text-xs"></i></span>
+          <h3 class="font-display font-semibold text-xl">Email Campaigns</h3>
+        </div>
         <p id="email-desc" class="text-muted leading-relaxed max-w-3xl mb-8"></p>
         <div id="email-grid" class="grid sm:grid-cols-2 gap-6 max-w-3xl"></div>
       </div>
@@ -523,19 +534,14 @@ const SITE_CONFIG = {
   ],
 
 
-  tabs: [
-    { id: "funnel", label: "Funnel Design", icon: "fa-solid fa-funnel-dollar" },
-    { id: "workflows", label: "Workflows & Automations", icon: "fa-solid fa-diagram-project" },
-    { id: "email", label: "Email Campaigns", icon: "fa-solid fa-envelope-open-text" },
-  ],
-
   funnelDesign: {
     desc: "Designed high-converting lead capture funnels that capture prospects, sync data to your CRM, and trigger automated follow-ups — helping businesses close more clients faster.",
     images: [
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpZeQPUkLyAXAtgZHhvQGRMJq2VanQh1ccDMJtAdHwuNhzelGGsr0Tn18Hs1X3j7x08ntsjNtWaQYqg9xyW-J9iBqxhFTod8SXwwz5cZzyuUhAFuO9mEvLTZQ8mYn3itMSWhx7faTRDPoh-E4P5VsQG5QVRdCAxlmI9s3e-IiA8LE5Qy0O6k602t2dRunU/w317-h709/screencapture-app-donayre-info-v2-preview-ay0mMzw9OhyuQTpZ4Fna-2026-03-15-23_37_57.png",
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFLFqq8XtrBebSB2jFzSQNvkVjBGcTxHLSozmp0PGa8Cfr0qbM_FVArdy_HNlQMt21_NqpWatm8jvDizsbCzknpTHtaFX4ubom_SdssxTyEQ_Xo6pn3LYldKxQPnxeqipvIvq8mj6pLsgyZVUU9TtGme07vKApVApzTc647c_VQSROQaAbow3c_smxEqnc/w315-h916/screencapture-app-gohighlevel-v2-preview-aGN9WKMacXAYLKp5FWFW-2026-03-28-08_12_33.png",
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifXYkLl0iMqkIvpCoAZu-XyRfZ1I2GjVcNLremmlg9_Wbb1h8VTAF_rPrhIZf0cHYKhyphenhyphenySd75GnjLDhX6sJj4c5as5mt7m3jSNZAtKEA5KWQyJfWtDYCKkdSxWnpXgfaXyrlQFvMQOgiCwkMdHx_AONDRuQw_iQSuDDoTcBNIXjwxn27EiNt7U9Q7hbG0O/w311-h824/screencapture-app-gohighlevel-v2-preview-pGz7Glz4OMYFhmnXGfzb-2026-03-24-12_26_15.png",
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_j6eRAcm-seTAHXBGrbUmCcTv-WRP0yWfG-KGhgS6w_aau3iE33aROK1ogb-nWy7TZAsWy0q8peQ_yj4kVnU9pwBFrC391Jpg32q8uKV-OVrMDQi10vDxLCkw6r9p0JM1JQYYO2TPaF2oa9LS_FYsHGn2To6xC6ii6rF7WMrV-UU70KCGm37RCfpcZduX/w326-h915/screencapture-app-gohighlevel-v2-preview-puoUdGM9iGUlS1JcXFY0-2026-03-18-10_19_16.png",
+      "funnel-design/fd1.png",
+      "funnel-design/fd2.png",
+      "funnel-design/fd3.png",
+      "funnel-design/fd4.png",
+      "funnel-design/fd5.png",
     ],
   },
 
@@ -872,28 +878,6 @@ function mockupDental(){
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-green)">45+</div><div class="mock-lbl">5-Star Reviews</div></div>
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-blue)">↓ No-shows</div><div class="mock-lbl">Reduced</div></div>
     </div>`;
-}
-
-function renderTabs(){
-  const tabBar = document.getElementById("tab-buttons");
-  tabBar.innerHTML = SITE_CONFIG.tabs.map((t,i) => `
-    <button id="tab-btn-${t.id}" data-tab="${t.id}" role="tab" aria-selected="${i===0}"
-      class="tab-btn magnetic${i===0 ? " active" : ""}"><i class="${t.icon} mr-2"></i>${t.label}</button>
-  `).join("");
-
-  tabBar.querySelectorAll(".tab-btn").forEach(btn=>{
-    btn.addEventListener("click", ()=>{
-      const target = btn.getAttribute("data-tab");
-      tabBar.querySelectorAll(".tab-btn").forEach(b=>{
-        const isActive = b === btn;
-        b.classList.toggle("active", isActive);
-        b.setAttribute("aria-selected", isActive ? "true" : "false");
-      });
-      ["funnel","workflows","email"].forEach(id=>{
-        document.getElementById(`panel-${id}`).classList.toggle("hidden", id !== target);
-      });
-    });
-  });
 }
 
 function renderFunnelPanel(){
@@ -1236,7 +1220,6 @@ document.addEventListener("DOMContentLoaded", ()=>{
   bindText();
   renderProcess();
   renderCaseStudies();
-  renderTabs();
   renderFunnelPanel();
   renderWorkflowsPanel();
   renderEmailPanel();
