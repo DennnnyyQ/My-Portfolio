@@ -6,651 +6,827 @@
   ============================================================================
 -->
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Den Mark Quibol — Automation Engineer</title>
-<meta name="description" content="Den Mark Quibol engineers automation systems in GoHighLevel that capture, qualify, and convert leads — eliminating repetitive manual follow-up." />
-<meta name="theme-color" content="#09090B" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Den Mark Quibol — Automation Engineer</title>
+  <meta name="description"
+    content="Den Mark Quibol engineers automation systems in GoHighLevel that capture, qualify, and convert leads — eliminating repetitive manual follow-up." />
+  <!-- <meta name="theme-color" content="#09090B" /> -->
+<meta name="theme-color" content="#012a3e" />
 
-<meta property="og:title" content="Den Mark Quibol — Automation Engineer" />
-<meta property="og:description" content="I engineer automation systems that capture, qualify, and convert leads using GoHighLevel, AI, and CRM workflows." />
-<meta property="og:type" content="website" />
+  <meta property="og:title" content="Den Mark Quibol — Automation Engineer" />
+  <meta property="og:description"
+    content="I engineer automation systems that capture, qualify, and convert leads using GoHighLevel, AI, and CRM workflows." />
+  <meta property="og:type" content="website" />
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Ctext x='32' y='40' font-family='Space Grotesk,sans-serif' font-weight='700' font-size='22' fill='%237C5CFF' text-anchor='middle'%3EDMQ%3C/text%3E%3C/svg%3E" />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Ctext x='32' y='40' font-family='Space Grotesk,sans-serif' font-weight='700' font-size='22' fill='%237C5CFF' text-anchor='middle'%3EDMQ%3C/text%3E%3C/svg%3E" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
-<link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body class="font-body antialiased">
 
-<!-- LOADER -->
-<div id="loader"><span class="mark">DMQ</span></div>
+  <!-- LOADER -->
+  <div id="loader"><span class="mark">DMQ</span></div>
 
-<!-- SCROLL PROGRESS -->
-<div id="progress"></div>
+  <!-- SCROLL PROGRESS -->
+  <div id="progress"></div>
 
-<!-- BACKDROP -->
-<div id="backdrop">
-  <div class="bubbles-bg" aria-hidden="true"><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div><div class="bubble"><span class="dot"></span></div></div>
-  <div class="grid-overlay"></div>
-  <div class="noise"></div>
-</div>
-<div id="spotlight"></div>
-
-<!-- CURSOR -->
-<div id="cursor-ring"></div>
-<div id="cursor-dot"></div>
-
-<!-- NAVBAR -->
-<header id="navbar" class="fixed top-4 inset-x-0 z-50 px-4">
-  <nav class="nav-inner max-w-3xl mx-auto rounded-full px-5 py-2.5 flex items-center justify-between relative z-10">
-    <a href="#hero" class="flex items-center gap-2.5 magnetic">
-      <span class="w-8 h-8 rounded-full grad-accent bg-white/5 border border-line flex items-center justify-center font-display font-semibold text-[11px]" style="background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(79,140,255,.15));">DMQ</span>
-    </a>
-
-    <div class="hidden lg:flex items-center gap-7 font-display text-[13px] text-muted">
-      <a href="#capabilities" class="hover:text-ink transition-colors magnetic">Capabilities</a>
-      <a href="#work" class="hover:text-ink transition-colors magnetic">Work</a>
-      <a href="#results" class="hover:text-ink transition-colors magnetic">Results</a>
+  <!-- BACKDROP -->
+  <div id="backdrop">
+    <div class="bubbles-bg" aria-hidden="true">
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
+      <div class="bubble"><span class="dot"></span></div>
     </div>
-
-    <a href="#contact" class="hidden lg:inline-flex btn btn-primary px-5 py-2 magnetic">Let's build</a>
-
-    <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-full glass flex items-center justify-center">
-      <i class="fa-solid fa-bars text-xs"></i>
-    </button>
-  </nav>
-  <div id="mobile-menu" class="lg:hidden max-w-3xl mx-auto mt-2 rounded-2xl nav-inner">
-    <div class="flex flex-col gap-1 px-6 py-5 text-sm font-display text-muted">
-      <a href="#capabilities" class="py-2.5">Capabilities</a>
-      <a href="#work" class="py-2.5">Work</a>
-      <a href="#results" class="py-2.5">Results</a>
-      <a href="#contact" class="mt-2 btn btn-primary justify-center py-2.5">Let's build</a>
-    </div>
+    <div class="grid-overlay"></div>
+    <div class="noise"></div>
   </div>
-</header>
+  <div id="spotlight"></div>
 
-<main class="relative z-10">
+  <!-- CURSOR -->
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
 
-  <!-- ===================== HERO ===================== -->
-  <section id="hero" class="relative min-h-screen flex items-center pt-36 pb-20 overflow-hidden">
-    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-[1.15fr_1fr] gap-16 items-center w-full">
+  <!-- NAVBAR -->
+  <header id="navbar" class="fixed top-4 inset-x-0 z-50 px-4">
+    <nav class="nav-inner max-w-3xl mx-auto rounded-full px-5 py-2.5 flex items-center justify-between relative z-10">
+      <a href="#hero" class="flex items-center gap-2.5 magnetic">
+        <span
+          class="w-8 h-8 rounded-full bg-white/5 border border-line flex items-center justify-center font-display font-semibold text-[11px]"
+          style="background:linear-gradient(135deg,rgba(1,197,206,.25),rgba(1,109,159,.35));">DMQ</span>
+      </a>
 
-      <div data-reveal>
-        <div class="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 mb-8">
-          <span class="w-1.5 h-1.5 rounded-full pulse"></span>
-          <span class="eyebrow">Available for new systems</span>
-        </div>
-
-        <h1 class="font-display font-semibold text-[3rem] sm:text-6xl lg:text-[4.4rem] leading-[1.02] tracking-tight">
-          Building<br/>
-          <span class="grad-accent">Automation</span><br/>
-          Systems That Scale.
-        </h1>
-
-        <p class="mt-8 text-lg text-muted leading-relaxed max-w-lg font-body">
-          I engineer automation systems that capture, qualify, and convert leads — using GoHighLevel, AI agents, and CRM workflows that eliminate repetitive manual follow-up.
-        </p>
-
-        <div class="mt-10 flex flex-wrap items-center gap-4">
-          <a href="#contact" class="btn btn-primary px-7 py-3.5 magnetic">
-            Start a project <i class="fa-solid fa-arrow-right text-xs"></i>
-          </a>
-          <a href="#work" class="btn btn-ghost px-7 py-3.5 magnetic">
-            View case studies
-          </a>
-        </div>
-
-        <div class="mt-14 flex items-center gap-6">
-          <div id="social-links-hero" class="flex items-center gap-3"></div>
-          <span class="w-px h-5 bg-line"></span>
-          <span class="text-xs text-faint font-mono tracking-wide" data-bind="location">Philippines · Remote</span>
-        </div>
+      <div class="hidden lg:flex items-center gap-7 font-display text-[13px] text-muted">
+        <a href="#capabilities" class="hover:text-ink transition-colors magnetic">Capabilities</a>
+        <a href="#work" class="hover:text-ink transition-colors magnetic">Work</a>
+        <a href="#offer" class="hover:text-ink transition-colors magnetic">What I do</a>
       </div>
 
-      <!-- RIGHT: signature live automation pipeline visual -->
-      <div class="relative" data-reveal style="transition-delay:.15s">
-        <div class="float-card glass-strong rounded-3xl p-6 shadow-glow max-w-md mx-auto relative">
+      <a href="#contact" class="hidden lg:inline-flex btn btn-primary px-5 py-2 magnetic">Let's build</a>
 
-          <!-- window chrome -->
-          <div class="flex items-center justify-between mb-6">
-            <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full pulse-dot"></span>
-              <span class="font-mono text-xs uppercase tracking-wider text-primary">Live · Automation</span>
-            </div>
-            <i class="fa-solid fa-diagram-project text-muted"></i>
-          </div>
-
-          <p class="font-display text-sm text-ink/90 mb-5">New Lead → Booked Call</p>
-
-          <!-- vertical pipeline rail -->
-          <div class="pipeline-rail pl-12 space-y-5 relative">
-            <div class="flow-dot-v" style="animation-delay:0s"></div>
-            <div class="flow-dot-v" style="animation-delay:1.6s"></div>
-
-            <div class="relative flex items-center gap-3">
-              <span class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-inbox text-xs"></i></span>
-              <div class="glass rounded-xl px-4 py-2.5 flex-1">
-                <p class="text-sm font-medium text-ink">Lead Captured</p>
-                <p class="text-xs text-muted font-mono">Facebook Ads → Funnel</p>
-              </div>
-            </div>
-            <div class="relative flex items-center gap-3">
-              <span class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-tag text-xs"></i></span>
-              <div class="glass rounded-xl px-4 py-2.5 flex-1">
-                <p class="text-sm font-medium text-ink">Tagged &amp; Segmented</p>
-                <p class="text-xs text-muted font-mono">Hot Lead · Service A</p>
-              </div>
-            </div>
-            <div class="relative flex items-center gap-3">
-              <span class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-comment-sms text-xs"></i></span>
-              <div class="glass rounded-xl px-4 py-2.5 flex-1">
-                <p class="text-sm font-medium text-ink">Nurture Sequence Sent</p>
-                <p class="text-xs text-muted font-mono">SMS + Email · Auto</p>
-              </div>
-            </div>
-            <div class="relative flex items-center gap-3">
-              <span class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-calendar-check text-xs"></i></span>
-              <div class="glass rounded-xl px-4 py-2.5 flex-1">
-                <p class="text-sm font-medium text-ink">Call Booked</p>
-                <p class="text-xs text-muted font-mono">Calendar synced</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- floating toast notifications -->
-          <div id="toast-1" class="toast-chip absolute -right-6 top-10 glass-strong rounded-xl px-3 py-2 text-xs font-mono shadow-glow hidden lg:block">
-            📩 New lead from Facebook Ads
-          </div>
-          <div id="toast-2" class="toast-chip absolute -left-8 top-1/2 glass-strong rounded-xl px-3 py-2 text-xs font-mono shadow-glow hidden lg:block">
-            💬 SMS sent automatically
-          </div>
-          <div id="toast-3" class="toast-chip absolute -right-4 bottom-8 glass-strong rounded-xl px-3 py-2 text-xs font-mono shadow-glow hidden lg:block">
-            📅 Appointment booked
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===================== BEHIND THE SYSTEMS ===================== -->
-  <section id="about" class="relative py-28 border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-16 items-center">
-
-      <div class="relative max-w-md mx-auto lg:max-w-none" data-reveal>
-        <span class="absolute -inset-6 rounded-[2rem] opacity-40 pointer-events-none" style="background:linear-gradient(135deg,#7C5CFF,#4F8CFF); filter:blur(60px);"></span>
-        <div class="relative rounded-3xl overflow-hidden border border-line bg-surface">
-          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVH4BbYkPebnrzo8LRS7I0XM5waLsdelN8_0HnoFJHEkbB3PiJ4_w25rLtzXf16_HInMll_E3-57igcGLT3c_TH5gf8-8D5b5HlLQxOzxbOk0jTDtX2M6zq03TpGZJL1Z_OASx-0FKf1w2ov0ITgr8PT_8uOQLC6Vz8rc82iu1BdYCO_tqQVRcYWpgvbP3/w573-h573/dENNYs.png"
-               alt="Den Mark Quibol"
-               class="w-full aspect-square object-cover" />
-          <div class="absolute inset-x-0 bottom-0 p-5 pt-16 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
-            <div class="inline-flex items-center gap-2 rounded-full glass px-3.5 py-1.5">
-              <span class="w-1.5 h-1.5 rounded-full pulse-dot"></span>
-              <span class="font-mono text-[10px] tracking-widest uppercase text-ink">Available for new systems</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="space-y-6" data-reveal style="transition-delay:.1s">
-        <span class="eyebrow">Behind the systems</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] leading-tight">The builder</h2>
-        <p class="text-xl lg:text-2xl leading-relaxed text-ink font-display font-medium">
-          I'm Den Mark Quibol — I design and build the automation layer that sits between a business's ads and its calendar.
-        </p>
-        <p class="text-muted leading-relaxed max-w-2xl">
-          Most businesses don't lose deals because their traffic is bad. They lose them in the gap between a lead raising their hand and someone actually following up. I close that gap — with funnels, CRM pipelines, and follow-up sequences built inside GoHighLevel that run whether or not anyone's watching.
-        </p>
-        <div class="grid sm:grid-cols-3 gap-4 pt-4">
-          <div class="card rounded-xl p-5">
-            <p class="font-display font-semibold text-sm">GoHighLevel</p>
-            <p class="text-xs text-faint mt-1">Primary platform</p>
-          </div>
-          <div class="card rounded-xl p-5">
-            <p class="font-display font-semibold text-sm">Manila, PH</p>
-            <p class="text-xs text-faint mt-1">Remote-friendly</p>
-          </div>
-          <div class="card rounded-xl p-5">
-            <p class="font-display font-semibold text-sm">24h reply</p>
-            <p class="text-xs text-faint mt-1">Typical response</p>
-          </div>
-        </div>
+      <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        class="lg:hidden w-9 h-9 rounded-full glass flex items-center justify-center">
+        <i class="fa-solid fa-bars text-xs"></i>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="lg:hidden max-w-3xl mx-auto mt-2 rounded-2xl nav-inner">
+      <div class="flex flex-col gap-1 px-6 py-5 text-sm font-display text-muted">
+        <a href="#capabilities" class="py-2.5">Capabilities</a>
+        <a href="#work" class="py-2.5">Work</a>
+        <a href="#offer" class="py-2.5">What I do</a>
+        <a href="#contact" class="mt-2 btn btn-primary justify-center py-2.5">Let's build</a>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- ===================== CAPABILITIES ===================== -->
-  <section id="capabilities" class="relative py-28 border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="max-w-2xl mb-16" data-reveal>
-        <span class="eyebrow">Capabilities</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">One system, five stages</h2>
-        <p class="mt-5 text-muted leading-relaxed">
-          Every engagement moves a lead through the same pipeline — each stage automated, each handoff instant.
-        </p>
-      </div>
+  <main class="relative z-10">
 
-      <div id="process-rail" class="process-rail grid lg:grid-cols-5 gap-10 lg:gap-6" data-reveal></div>
-    </div>
-  </section>
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-36 pb-20 overflow-hidden">
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-[1.15fr_1fr] gap-16 items-center w-full">
 
-  <!-- ===================== WORK / CASE STUDIES ===================== -->
-  <section id="work" class="relative py-28 border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="max-w-2xl mb-16" data-reveal>
-        <span class="eyebrow">Selected work</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">Case studies</h2>
-        <p class="mt-5 text-muted leading-relaxed">Real systems, built inside GoHighLevel for real businesses.</p>
-      </div>
-
-      <div id="case-studies" class="space-y-8"></div>
-    </div>
-  </section>
-
-  <!-- ===================== SERVICES — tabbed showcase of real builds ===================== -->
-  <section id="services" class="relative py-28 border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="max-w-2xl mb-16" data-reveal>
-        <span class="eyebrow">What I build</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">A look inside the systems I build</h2>
-        <p class="mt-5 text-muted leading-relaxed">Real funnels, automations, and email sequences built inside GoHighLevel — not mockups.</p>
-      </div>
-
-      <div class="mb-20" data-reveal>
-        <div class="flex items-center gap-3 mb-4">
-          <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-funnel-dollar text-xs"></i></span>
-          <h3 class="font-display font-semibold text-xl">Funnel Design</h3>
-        </div>
-        <p id="funnel-desc" class="text-muted leading-relaxed max-w-3xl mb-8"></p>
-        <div id="funnel-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5"></div>
-      </div>
-
-      <div class="mb-20" data-reveal>
-        <div class="flex items-center gap-3 mb-4">
-          <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-diagram-project text-xs"></i></span>
-          <h3 class="font-display font-semibold text-xl">Workflows &amp; Automations</h3>
-        </div>
-        <p class="text-muted leading-relaxed max-w-3xl mb-8">Automated sequences that respond to leads, alert the team, and keep pipelines moving without manual work.</p>
-        <div id="workflows-tab-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-      </div>
-
-      <div data-reveal>
-        <div class="flex items-center gap-3 mb-4">
-          <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i class="fa-solid fa-envelope-open-text text-xs"></i></span>
-          <h3 class="font-display font-semibold text-xl">Email Campaigns</h3>
-        </div>
-        <p id="email-desc" class="text-muted leading-relaxed max-w-3xl mb-8"></p>
-        <div id="email-grid" class="grid sm:grid-cols-2 gap-6 max-w-3xl"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== BUILDS — standalone capability showcase ===================== -->
-  <section id="builds" class="relative py-28 bg-grid-soft border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="max-w-2xl mb-14" data-reveal>
-        <span class="eyebrow">Inside the system</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">A few more pieces that keep everything connected</h2>
-        <p class="mt-5 text-muted leading-relaxed">The quieter infrastructure underneath every funnel and follow-up sequence.</p>
-      </div>
-      <div id="builds-grid" class="grid lg:grid-cols-3 gap-6"></div>
-    </div>
-  </section>
-
-  <!-- ===================== RESULTS ===================== -->
-  <section id="results" class="relative py-28 border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="max-w-2xl mb-16" data-reveal>
-        <span class="eyebrow">Results</span>
-        <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">Numbers, not adjectives</h2>
-      </div>
-      <div id="stats-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-5"></div>
-    </div>
-  </section>
-
-  <!-- ===================== CONTACT ===================== -->
-  <section id="contact" class="relative py-28 border-t border-line">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="grid lg:grid-cols-[1.1fr_1fr] gap-16">
         <div data-reveal>
-          <span class="eyebrow">Get in touch</span>
-          <h2 class="font-display font-semibold text-4xl lg:text-[3.2rem] mt-4 leading-[1.05]">Let's build.</h2>
-          <p class="mt-6 text-muted leading-relaxed max-w-md">
-            Tell me where leads are slipping through. I'll reply within 24 hours with a clear next step.
+          <div class="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 mb-8">
+            <span class="w-1.5 h-1.5 rounded-full pulse"></span>
+            <span class="eyebrow">Available for new systems</span>
+          </div>
+          <h1 class="font-display font-semibold text-[3rem] sm:text-6xl lg:text-[4.4rem] leading-[1.02] tracking-tight">
+            Give Your Business<br />
+            the Power of<br />
+            <span class="grad-accent">Automation.</span>
+          </h1>
+
+          <p class="mt-8 text-lg text-muted leading-relaxed max-w-lg font-body">
+            I build intelligent automation systems that connect CRM platforms, AI agents, and business workflows —
+            transforming manual processes into streamlined operations that support sustainable growth.
+
+          <div class="mt-10 flex flex-wrap items-center gap-4">
+            <a href="#contact" class="btn btn-primary px-7 py-3.5 magnetic">
+              Start a project <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+            <a href="#work" class="btn btn-ghost px-7 py-3.5 magnetic">
+              View case studies
+            </a>
+          </div>
+
+          <div class="mt-14 flex items-center gap-6">
+            <div id="social-links-hero" class="flex items-center gap-3"></div>
+            <span class="w-px h-5 bg-line"></span>
+            <span class="text-xs text-faint font-mono tracking-wide" data-bind="location">Philippines · Remote</span>
+          </div>
+        </div>
+
+        <!-- RIGHT: signature live automation pipeline visual -->
+        <div class="relative" data-reveal style="transition-delay:.15s">
+          <div class="float-card glass-strong rounded-3xl p-6 shadow-glow max-w-md mx-auto relative">
+
+            <!-- window chrome -->
+            <div class="flex items-center justify-between mb-6">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full pulse-dot"></span>
+                <span class="font-mono text-xs uppercase tracking-wider text-primary">Live · Automation</span>
+              </div>
+              <i class="fa-solid fa-diagram-project text-muted"></i>
+            </div>
+
+            <p class="font-display text-sm text-ink/90 mb-5">New Lead → Booked Call</p>
+
+            <!-- vertical pipeline rail -->
+            <div class="pipeline-rail pl-12 space-y-5 relative">
+              <div class="flow-dot-v" style="animation-delay:0s"></div>
+              <div class="flow-dot-v" style="animation-delay:1.6s"></div>
+
+              <div class="relative flex items-center gap-3">
+                <span
+                  class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                    class="fa-solid fa-inbox text-xs"></i></span>
+                <div class="glass rounded-xl px-4 py-2.5 flex-1">
+                  <p class="text-sm font-medium text-ink">Lead Captured</p>
+                  <p class="text-xs text-muted font-mono">Facebook Ads → Funnel</p>
+                </div>
+              </div>
+              <div class="relative flex items-center gap-3">
+                <span
+                  class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                    class="fa-solid fa-tag text-xs"></i></span>
+                <div class="glass rounded-xl px-4 py-2.5 flex-1">
+                  <p class="text-sm font-medium text-ink">Tagged &amp; Segmented</p>
+                  <p class="text-xs text-muted font-mono">Hot Lead · Service A</p>
+                </div>
+              </div>
+              <div class="relative flex items-center gap-3">
+                <span
+                  class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                    class="fa-solid fa-comment-sms text-xs"></i></span>
+                <div class="glass rounded-xl px-4 py-2.5 flex-1">
+                  <p class="text-sm font-medium text-ink">Nurture Sequence Sent</p>
+                  <p class="text-xs text-muted font-mono">SMS + Email · Auto</p>
+                </div>
+              </div>
+              <div class="relative flex items-center gap-3">
+                <span
+                  class="absolute -left-12 w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                    class="fa-solid fa-calendar-check text-xs"></i></span>
+                <div class="glass rounded-xl px-4 py-2.5 flex-1">
+                  <p class="text-sm font-medium text-ink">Call Booked</p>
+                  <p class="text-xs text-muted font-mono">Calendar synced</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- floating toast notifications -->
+            <div id="toast-1"
+              class="toast-chip absolute -right-6 top-10 glass-strong rounded-xl px-3 py-2 text-xs font-mono shadow-glow hidden lg:block">
+              📩 New lead from Facebook Ads
+            </div>
+            <div id="toast-2"
+              class="toast-chip absolute -left-8 top-1/2 glass-strong rounded-xl px-3 py-2 text-xs font-mono shadow-glow hidden lg:block">
+              💬 SMS sent automatically
+            </div>
+            <div id="toast-3"
+              class="toast-chip absolute -right-4 bottom-8 glass-strong rounded-xl px-3 py-2 text-xs font-mono shadow-glow hidden lg:block">
+              📅 Appointment booked
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== BEHIND THE SYSTEMS ===================== -->
+    <section id="about" class="relative py-28 border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-16 items-center">
+
+        <div class="relative max-w-md mx-auto lg:max-w-none" data-reveal>
+          <span class="absolute -inset-6 rounded-[2rem] opacity-40 pointer-events-none"
+            style="background:linear-gradien(135deg,#01c5ce,#016d9f); filter:blur(60px);"></span>
+          <div class="relative rounded-3xl overflow-hidden border border-line bg-surface">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVH4BbYkPebnrzo8LRS7I0XM5waLsdelN8_0HnoFJHEkbB3PiJ4_w25rLtzXf16_HInMll_E3-57igcGLT3c_TH5gf8-8D5b5HlLQxOzxbOk0jTDtX2M6zq03TpGZJL1Z_OASx-0FKf1w2ov0ITgr8PT_8uOQLC6Vz8rc82iu1BdYCO_tqQVRcYWpgvbP3/w573-h573/dENNYs.png"
+              alt="Den Mark Quibol" class="w-full aspect-square object-cover" />
+            <div
+              class="absolute inset-x-0 bottom-0 p-5 pt-16 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+              <div class="inline-flex items-center gap-2 rounded-full glass px-3.5 py-1.5">
+                <span class="w-1.5 h-1.5 rounded-full pulse-dot"></span>
+                <span class="font-mono text-[10px] tracking-widest uppercase text-ink">Available for new systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-6" data-reveal style="transition-delay:.1s">
+          <span class="eyebrow">Behind the systems</span>
+
+
+          <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] leading-tight mb-6">
+            The builder.
+          </h2>
+
+          <p class="text-2xl lg:text-4xl leading-[1.2] text-ink font-display font-medium tracking-tight mb-6">
+            Your business doesn't need more manual work.
+            <span class="grad-accent">It needs better systems.</span>
           </p>
 
-          <div class="mt-12 space-y-4 max-w-md">
-            <div class="card rounded-xl p-5 flex items-center gap-4">
-              <span class="w-10 h-10 rounded-full bg-white/5 border border-line flex items-center justify-center text-primary"><i class="fa-solid fa-phone text-sm"></i></span>
-              <div>
-                <p class="text-xs font-mono uppercase tracking-widest text-faint">Phone</p>
-                <p class="font-medium text-sm" data-bind="phone">+63 951 611 0494</p>
-              </div>
+          <p class="text-muted leading-relaxed max-w-2xl">
+            I'm Den Mark Quibol. I design CRM workflows, intelligent automations, and connected systems that help
+            businesses capture opportunities, stay organized, and operate more efficiently.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-4 pt-4">
+            <div class="card rounded-xl p-5">
+              <p class="font-display font-semibold text-sm">GoHighLevel</p>
+              <p class="text-xs text-faint mt-1">Primary platform</p>
             </div>
-            <div class="card rounded-xl p-5 flex items-center gap-4">
-              <span class="w-10 h-10 rounded-full bg-white/5 border border-line flex items-center justify-center text-primary"><i class="fa-solid fa-envelope text-sm"></i></span>
-              <div>
-                <p class="text-xs font-mono uppercase tracking-widest text-faint">Email</p>
-                <p class="font-medium text-sm break-all" data-bind="email">quiboldenmark27@gmail.com</p>
-              </div>
+            <div class="card rounded-xl p-5">
+              <p class="font-display font-semibold text-sm">Manila, PH</p>
+              <p class="text-xs text-faint mt-1">Remote-friendly</p>
+            </div>
+            <div class="card rounded-xl p-5">
+              <p class="font-display font-semibold text-sm">24h reply</p>
+              <p class="text-xs text-faint mt-1">Typical response</p>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div data-reveal style="transition-delay:.1s">
-          <form id="contact-form" class="card rounded-2xl p-8 space-y-5">
-            <div>
-              <label for="cf-name" class="text-xs font-mono uppercase tracking-widest text-faint">Name</label>
-              <input id="cf-name" name="name" type="text" required placeholder="Your full name"
-                class="mt-2 w-full bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors" />
-            </div>
-            <div>
-              <label for="cf-phone" class="text-xs font-mono uppercase tracking-widest text-faint">Phone</label>
-              <div class="mt-2 flex gap-2">
-                <select id="cf-country-code" name="country_code" required
-                  class="w-32 bg-white/[0.03] border border-line rounded-lg px-3 py-3 text-sm focus:border-primary/60 outline-none transition-colors text-muted">
-                  <option value="+63">🇵🇭 +63 (PH)</option>
-                  <option value="+1">🇺🇸 +1 (US)</option>
-                  <option value="+44">🇬🇧 +44 (UK)</option>
-                  <option value="+61">🇦🇺 +61 (AU)</option>
-                  <option value="+81">🇯🇵 +81 (JP)</option>
-                  <option value="+86">🇨🇳 +86 (CN)</option>
-                  <option value="+49">🇩🇪 +49 (DE)</option>
-                  <option value="+33">🇫🇷 +33 (FR)</option>
-                  <option value="+39">🇮🇹 +39 (IT)</option>
-                  <option value="+34">🇪🇸 +34 (ES)</option>
-                  <option value="+55">🇧🇷 +55 (BR)</option>
-                  <option value="+91">🇮🇳 +91 (IN)</option>
-                  <option value="+82">🇰🇷 +82 (KR)</option>
-                  <option value="+7">🇷🇺 +7 (RU)</option>
-                  <option value="+27">🇿🇦 +27 (ZA)</option>
-                  <option value="+52">🇲🇽 +52 (MX)</option>
-                  <option value="+54">🇦🇷 +54 (AR)</option>
-                  <option value="+56">🇨🇱 +56 (CL)</option>
-                  <option value="+57">🇨🇴 +57 (CO)</option>
-                  <option value="+60">🇲🇾 +60 (MY)</option>
-                  <option value="+62">🇮🇩 +62 (ID)</option>
-                  <option value="+64">🇳🇿 +64 (NZ)</option>
-                  <option value="+65">🇸🇬 +65 (SG)</option>
-                  <option value="+66">🇹🇭 +66 (TH)</option>
-                  <option value="+971">🇦🇪 +971 (AE)</option>
-                  <option value="+966">🇸🇦 +966 (SA)</option>
-                  <option value="+31">🇳🇱 +31 (NL)</option>
-                  <option value="+32">🇧🇪 +32 (BE)</option>
-                  <option value="+46">🇸🇪 +46 (SE)</option>
-                  <option value="+47">🇳🇴 +47 (NO)</option>
-                  <option value="+45">🇩🇰 +45 (DK)</option>
-                  <option value="+358">🇫🇮 +358 (FI)</option>
-                  <option value="+41">🇨🇭 +41 (CH)</option>
-                  <option value="+43">🇦🇹 +43 (AT)</option>
-                  <option value="+351">🇵🇹 +351 (PT)</option>
-                  <option value="+30">🇬🇷 +30 (GR)</option>
-                  <option value="+90">🇹🇷 +90 (TR)</option>
-                  <option value="+972">🇮🇱 +972 (IL)</option>
-                  <option value="+92">🇵🇰 +92 (PK)</option>
-                  <option value="+880">🇧🇩 +880 (BD)</option>
-                  <option value="+234">🇳🇬 +234 (NG)</option>
-                  <option value="+254">🇰🇪 +254 (KE)</option>
-                  <option value="+233">🇬🇭 +233 (GH)</option>
-                </select>
-                <input id="cf-phone" name="phone" type="tel" required placeholder="951 611 0494"
-                  class="flex-1 bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors" />
-              </div>
-            </div>
-            <div>
-              <label for="cf-email" class="text-xs font-mono uppercase tracking-widest text-faint">Email</label>
-              <input id="cf-email" name="email" type="email" required placeholder="you@business.com"
-                class="mt-2 w-full bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors" />
-            </div>
-            <div>
-              <label for="cf-message" class="text-xs font-mono uppercase tracking-widest text-faint">Message</label>
-              <textarea id="cf-message" name="message" rows="4" required placeholder="What do you need automated?"
-                class="mt-2 w-full bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors resize-none"></textarea>
-            </div>
+    <!-- ===================== CAPABILITIES ===================== -->
+    <section id="capabilities" class="relative py-28 border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-16" data-reveal>
+          <span class="eyebrow">Capabilities</span>
+          <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">One system, five stages
+          </h2>
+          <p class="mt-5 text-muted leading-relaxed">
+            Every engagement moves a lead through the same pipeline — each stage automated, each handoff instant.
+          </p>
+        </div>
 
-            <button type="submit" id="cf-submit" class="btn btn-primary w-full justify-center px-7 py-3.5 magnetic">
-              <span id="cf-submit-label">Send message</span>
-              <i class="fa-solid fa-arrow-right text-xs"></i>
-            </button>
+        <div id="process-rail" class="process-rail grid lg:grid-cols-5 gap-10 lg:gap-6" data-reveal></div>
+      </div>
+    </section>
 
-            <p id="cf-status" class="text-sm text-center min-h-[1.25rem]"></p>
-          </form>
+    <!-- ===================== WORK / CASE STUDIES ===================== -->
+    <section id="work" class="relative py-28 border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-16" data-reveal>
+          <span class="eyebrow">Selected work</span>
+          <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">Case studies</h2>
+          <p class="mt-5 text-muted leading-relaxed">Real systems, built inside GoHighLevel for real businesses.</p>
+        </div>
+
+        <div id="case-slider" role="region" aria-roledescription="carousel" aria-label="Case studies" data-reveal>
+
+          <!-- controls: centered, ABOVE the cards -->
+          <div class="flex flex-col items-center gap-3 mb-8">
+            <div class="flex items-center justify-center gap-2 sm:gap-3 w-full">
+              <button type="button" data-case-prev aria-label="Previous case study"
+                class="case-arrow lg:hidden magnetic"><i class="fa-solid fa-arrow-left text-xs"></i></button>
+              <div id="case-pager" role="tablist" aria-label="Choose a case study"
+                class="flex items-center justify-center gap-2 flex-wrap"></div>
+              <button type="button" data-case-next aria-label="Next case study" class="case-arrow lg:hidden magnetic"><i
+                  class="fa-solid fa-arrow-right text-xs"></i></button>
+            </div>
+            <p id="case-counter" class="font-mono text-[11px] tracking-widest text-faint uppercase text-center"
+              aria-live="polite"></p>
+          </div>
+
+          <!-- cards + side arrows vertically centered on the card (desktop) -->
+          <div class="case-stage">
+            <div class="case-rail case-rail-left hidden lg:block"><button type="button" data-case-prev
+                aria-label="Previous case study" class="case-arrow case-arrow-side magnetic"><i
+                  class="fa-solid fa-arrow-left text-xs"></i></button></div>
+            <div id="case-studies"></div>
+            <div class="case-rail case-rail-right hidden lg:block"><button type="button" data-case-next
+                aria-label="Next case study" class="case-arrow case-arrow-side magnetic"><i
+                  class="fa-solid fa-arrow-right text-xs"></i></button></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-</main>
+    <!-- ===================== SERVICES — tabbed showcase of real builds ===================== -->
+    <section id="services" class="relative py-28 border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-16" data-reveal>
+          <span class="eyebrow">What I build</span>
+          <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">A look inside the systems
+            I build</h2>
+          <p class="mt-5 text-muted leading-relaxed">Real funnels, automations, and email sequences built inside
+            GoHighLevel — not mockups.</p>
+        </div>
 
-<!-- ===================== FOOTER ===================== -->
-<footer class="relative z-10 border-t border-line py-10">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center justify-between gap-6">
-    <div class="flex items-center gap-3">
-      <span class="w-8 h-8 rounded-full flex items-center justify-center font-display font-semibold text-[11px] border border-line" style="background:linear-gradient(135deg,rgba(124,92,255,.2),rgba(79,140,255,.12));">DMQ</span>
-      <p class="text-xs text-faint font-mono tracking-wide">© <span id="year"></span> Den Mark Quibol</p>
+        <div class="mb-20" data-reveal>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                class="fa-solid fa-funnel-dollar text-xs"></i></span>
+            <h3 class="font-display font-semibold text-xl">Funnel Design</h3>
+          </div>
+          <p id="funnel-desc" class="text-muted leading-relaxed max-w-3xl mb-8"></p>
+          <div id="funnel-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5"></div>
+        </div>
+
+        <div class="mb-20" data-reveal>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                class="fa-solid fa-diagram-project text-xs"></i></span>
+            <h3 class="font-display font-semibold text-xl">Workflows &amp; Automations</h3>
+          </div>
+          <p class="text-muted leading-relaxed max-w-3xl mb-8">Automated sequences that respond to leads, alert the
+            team, and keep pipelines moving without manual work.</p>
+          <div id="workflows-tab-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+
+        <div data-reveal>
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-9 h-9 rounded-full glass flex items-center justify-center text-primary"><i
+                class="fa-solid fa-envelope-open-text text-xs"></i></span>
+            <h3 class="font-display font-semibold text-xl">Email Campaigns</h3>
+          </div>
+          <p id="email-desc" class="text-muted leading-relaxed max-w-3xl mb-8"></p>
+          <div id="email-grid" class="grid sm:grid-cols-2 gap-6 max-w-3xl"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BUILDS — standalone capability showcase ===================== -->
+    <section id="builds" class="relative py-28 bg-grid-soft border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-14" data-reveal>
+          <span class="eyebrow">Inside the system</span>
+          <h2 class="font-display font-semibold text-3xl lg:text-[2.6rem] mt-4 leading-tight">A few more pieces that
+            keep everything connected</h2>
+          <p class="mt-5 text-muted leading-relaxed">The quieter infrastructure underneath every funnel and follow-up
+            sequence.</p>
+        </div>
+        <div id="builds-grid" class="grid lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ===================== RESULTS ===================== -->
+    <section id="offer" class="relative py-28 border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="text-center mb-10" data-reveal>
+          <h2 class="font-display font-bold text-2xl lg:text-3xl leading-tight">What I can do for you. <span
+              class="text-faint font-body font-normal text-base lg:text-lg">Pick one or stack a few.</span></h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-5 lg:gap-6 max-w-6xl mx-auto">
+          <article class="offer-card" data-reveal style="transition-delay:0.0s">
+            <div class="offer-top">
+              <div class="offer-icons"><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#F6A21E" d="M5.2 20V9.6L2 12.6 1 11.5 6.5 6l5.5 5.5-1 1.1-3.2-3V20z" />
+                    <path fill="#2EBD59" d="M12.2 20V6.6L9 9.6 8 8.5 13.5 3 19 8.5l-1 1.1-3.2-3V20z"
+                      transform="translate(-.6 .4)" />
+                    <path fill="#2F8BFF" d="M18.8 20V11.6l-2.6 2.4-1-1.1L20.3 8l5 4.9-1 1.1-2.6-2.4V20z"
+                      transform="translate(-4.6 2)" />
+                  </svg></span><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#EA4B71"
+                      d="M21.4737 5.6842c-1.1772 0-2.1663.8051-2.4468 1.8947h-2.8955c-1.235 0-2.289.893-2.492 2.111l-.1038.623a1.263 1.263 0 0 1-1.246 1.0555H11.289c-.2805-1.0896-1.2696-1.8947-2.4468-1.8947s-2.1663.8051-2.4467 1.8947H4.973c-.2805-1.0896-1.2696-1.8947-2.4468-1.8947C1.1311 9.4737 0 10.6047 0 12s1.131 2.5263 2.5263 2.5263c1.1772 0 2.1663-.8051 2.4468-1.8947h1.4223c.2804 1.0896 1.2696 1.8947 2.4467 1.8947 1.1772 0 2.1663-.8051 2.4468-1.8947h1.0008a1.263 1.263 0 0 1 1.2459 1.0555l.1038.623c.203 1.218 1.257 2.111 2.492 2.111h.3692c.2804 1.0895 1.2696 1.8947 2.4468 1.8947 1.3952 0 2.5263-1.131 2.5263-2.5263s-1.131-2.5263-2.5263-2.5263c-1.1772 0-2.1664.805-2.4468 1.8947h-.3692a1.263 1.263 0 0 1-1.246-1.0555l-.1037-.623A2.52 2.52 0 0 0 13.9607 12a2.52 2.52 0 0 0 .821-1.4794l.1038-.623a1.263 1.263 0 0 1 1.2459-1.0555h2.8955c.2805 1.0896 1.2696 1.8947 2.4468 1.8947 1.3952 0 2.5263-1.131 2.5263-2.5263s-1.131-2.5263-2.5263-2.5263m0 1.2632a1.263 1.263 0 0 1 1.2631 1.2631 1.263 1.263 0 0 1-1.2631 1.2632 1.263 1.263 0 0 1-1.2632-1.2632 1.263 1.263 0 0 1 1.2632-1.2631M2.5263 10.7368A1.263 1.263 0 0 1 3.7895 12a1.263 1.263 0 0 1-1.2632 1.2632A1.263 1.263 0 0 1 1.2632 12a1.263 1.263 0 0 1 1.2631-1.2632m6.3158 0A1.263 1.263 0 0 1 10.1053 12a1.263 1.263 0 0 1-1.2632 1.2632A1.263 1.263 0 0 1 7.579 12a1.263 1.263 0 0 1 1.2632-1.2632m10.1053 3.7895a1.263 1.263 0 0 1 1.2631 1.2632 1.263 1.263 0 0 1-1.2631 1.2631 1.263 1.263 0 0 1-1.2632-1.2631 1.263 1.263 0 0 1 1.2632-1.2632" />
+                  </svg></span><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#412991"
+                      d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z" />
+                  </svg></span></div>
+              <span class="offer-count">01 / 03</span>
+            </div>
+            <h3 class="offer-title">GHL Automation</h3>
+            <p class="offer-sub">Follow-up that runs on its own.</p>
+            <span class="offer-badge">Runs 24/7</span>
+            <ul class="offer-list">
+              <li><i class="fa-regular fa-circle-check"></i><span>Messages send themselves</span></li>
+              <li><i class="fa-regular fa-circle-check"></i><span>Leads move on their own</span></li>
+              <li><i class="fa-regular fa-circle-check"></i><span>AI does the busywork</span></li>
+            </ul>
+          </article>
+          <article class="offer-card" data-reveal style="transition-delay:0.08s">
+            <div class="offer-top">
+              <div class="offer-icons"><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#F6A21E" d="M5.2 20V9.6L2 12.6 1 11.5 6.5 6l5.5 5.5-1 1.1-3.2-3V20z" />
+                    <path fill="#2EBD59" d="M12.2 20V6.6L9 9.6 8 8.5 13.5 3 19 8.5l-1 1.1-3.2-3V20z"
+                      transform="translate(-.6 .4)" />
+                    <path fill="#2F8BFF" d="M18.8 20V11.6l-2.6 2.4-1-1.1L20.3 8l5 4.9-1 1.1-2.6-2.4V20z"
+                      transform="translate(-4.6 2)" />
+                  </svg></span><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4285F4"
+                      d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" />
+                  </svg></span><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4A154B"
+                      d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z" />
+                  </svg></span></div>
+              <span class="offer-count">02 / 03</span>
+            </div>
+            <h3 class="offer-title">CRM Setup</h3>
+            <p class="offer-sub">A CRM your team will actually use.</p>
+            <span class="offer-badge">Easy to use</span>
+            <ul class="offer-list">
+              <li><i class="fa-regular fa-circle-check"></i><span>Every contact easy to find</span></li>
+              <li><i class="fa-regular fa-circle-check"></i><span>A pipeline that fits how you sell</span></li>
+              <li><i class="fa-regular fa-circle-check"></i><span>New clients set up without you</span></li>
+            </ul>
+          </article>
+          <article class="offer-card" data-reveal style="transition-delay:0.16s">
+            <div class="offer-top">
+              <div class="offer-icons"><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#F6A21E" d="M5.2 20V9.6L2 12.6 1 11.5 6.5 6l5.5 5.5-1 1.1-3.2-3V20z" />
+                    <path fill="#2EBD59" d="M12.2 20V6.6L9 9.6 8 8.5 13.5 3 19 8.5l-1 1.1-3.2-3V20z"
+                      transform="translate(-.6 .4)" />
+                    <path fill="#2F8BFF" d="M18.8 20V11.6l-2.6 2.4-1-1.1L20.3 8l5 4.9-1 1.1-2.6-2.4V20z"
+                      transform="translate(-4.6 2)" />
+                  </svg></span><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#61DAFB"
+                      d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z" />
+                  </svg></span><span class="offer-ico"><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#06B6D4"
+                      d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" />
+                  </svg></span></div>
+              <span class="offer-count">03 / 03</span>
+            </div>
+            <h3 class="offer-title">AI-assisted Funnels</h3>
+            <p class="offer-sub">Pages that turn visitors into leads.</p>
+            <span class="offer-badge">Built to convert</span>
+            <ul class="offer-list">
+              <li><i class="fa-regular fa-circle-check"></i><span>Fast pages people finish</span></li>
+              <li><i class="fa-regular fa-circle-check"></i><span>Checkout that just works</span></li>
+              <li><i class="fa-regular fa-circle-check"></i><span>Lives in GHL or on its own</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="text-center mt-16 max-w-2xl mx-auto" data-reveal>
+          <span class="font-mono text-[11px] tracking-widest uppercase" style="color:#01c5ce">Live automation</span>
+          <h3 class="font-display font-bold text-3xl lg:text-4xl mt-3 leading-tight">One form. The rest runs itself.
+          </h3>
+          <p class="mt-4 text-muted leading-relaxed">Someone fills a form. The system books the call, sends reminders,
+            and sorts what happens next.</p>
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <span class="offer-chip"><i class="fa-solid fa-rocket"></i> GoHighLevel CRM</span>
+            <span class="offer-chip"><i class="fa-regular fa-envelope"></i> Email &amp; SMS</span>
+            <span class="offer-chip"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Assistant</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="relative py-28 border-t border-line">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid lg:grid-cols-[1.1fr_1fr] gap-16">
+          <div data-reveal>
+            <span class="eyebrow">Get in touch</span>
+            <h2 class="font-display font-semibold text-4xl lg:text-[3.2rem] mt-4 leading-[1.05]">Let's build.</h2>
+            <p class="mt-6 text-muted leading-relaxed max-w-md">
+              Tell me where leads are slipping through. I'll reply within 24 hours with a clear next step.
+            </p>
+
+            <div class="mt-12 space-y-4 max-w-md">
+              <div class="card rounded-xl p-5 flex items-center gap-4">
+                <span
+                  class="w-10 h-10 rounded-full bg-white/5 border border-line flex items-center justify-center text-primary"><i
+                    class="fa-solid fa-phone text-sm"></i></span>
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-widest text-faint">Phone</p>
+                  <p class="font-medium text-sm" data-bind="phone">+63 951 611 0494</p>
+                </div>
+              </div>
+              <div class="card rounded-xl p-5 flex items-center gap-4">
+                <span
+                  class="w-10 h-10 rounded-full bg-white/5 border border-line flex items-center justify-center text-primary"><i
+                    class="fa-solid fa-envelope text-sm"></i></span>
+                <div>
+                  <p class="text-xs font-mono uppercase tracking-widest text-faint">Email</p>
+                  <p class="font-medium text-sm break-all" data-bind="email">quiboldenmark27@gmail.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal style="transition-delay:.1s">
+            <form id="contact-form" class="card rounded-2xl p-8 space-y-5">
+              <div>
+                <label for="cf-name" class="text-xs font-mono uppercase tracking-widest text-faint">Name</label>
+                <input id="cf-name" name="name" type="text" required placeholder="Your full name"
+                  class="mt-2 w-full bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors" />
+              </div>
+              <div>
+                <label for="cf-phone" class="text-xs font-mono uppercase tracking-widest text-faint">Phone</label>
+                <div class="mt-2 flex gap-2">
+                  <select id="cf-country-code" name="country_code" required
+                    class="w-32 bg-white/[0.03] border border-line rounded-lg px-3 py-3 text-sm focus:border-primary/60 outline-none transition-colors text-muted">
+                    <option value="+63">🇵🇭 +63 (PH)</option>
+                    <option value="+1">🇺🇸 +1 (US)</option>
+                    <option value="+44">🇬🇧 +44 (UK)</option>
+                    <option value="+61">🇦🇺 +61 (AU)</option>
+                    <option value="+81">🇯🇵 +81 (JP)</option>
+                    <option value="+86">🇨🇳 +86 (CN)</option>
+                    <option value="+49">🇩🇪 +49 (DE)</option>
+                    <option value="+33">🇫🇷 +33 (FR)</option>
+                    <option value="+39">🇮🇹 +39 (IT)</option>
+                    <option value="+34">🇪🇸 +34 (ES)</option>
+                    <option value="+55">🇧🇷 +55 (BR)</option>
+                    <option value="+91">🇮🇳 +91 (IN)</option>
+                    <option value="+82">🇰🇷 +82 (KR)</option>
+                    <option value="+7">🇷🇺 +7 (RU)</option>
+                    <option value="+27">🇿🇦 +27 (ZA)</option>
+                    <option value="+52">🇲🇽 +52 (MX)</option>
+                    <option value="+54">🇦🇷 +54 (AR)</option>
+                    <option value="+56">🇨🇱 +56 (CL)</option>
+                    <option value="+57">🇨🇴 +57 (CO)</option>
+                    <option value="+60">🇲🇾 +60 (MY)</option>
+                    <option value="+62">🇮🇩 +62 (ID)</option>
+                    <option value="+64">🇳🇿 +64 (NZ)</option>
+                    <option value="+65">🇸🇬 +65 (SG)</option>
+                    <option value="+66">🇹🇭 +66 (TH)</option>
+                    <option value="+971">🇦🇪 +971 (AE)</option>
+                    <option value="+966">🇸🇦 +966 (SA)</option>
+                    <option value="+31">🇳🇱 +31 (NL)</option>
+                    <option value="+32">🇧🇪 +32 (BE)</option>
+                    <option value="+46">🇸🇪 +46 (SE)</option>
+                    <option value="+47">🇳🇴 +47 (NO)</option>
+                    <option value="+45">🇩🇰 +45 (DK)</option>
+                    <option value="+358">🇫🇮 +358 (FI)</option>
+                    <option value="+41">🇨🇭 +41 (CH)</option>
+                    <option value="+43">🇦🇹 +43 (AT)</option>
+                    <option value="+351">🇵🇹 +351 (PT)</option>
+                    <option value="+30">🇬🇷 +30 (GR)</option>
+                    <option value="+90">🇹🇷 +90 (TR)</option>
+                    <option value="+972">🇮🇱 +972 (IL)</option>
+                    <option value="+92">🇵🇰 +92 (PK)</option>
+                    <option value="+880">🇧🇩 +880 (BD)</option>
+                    <option value="+234">🇳🇬 +234 (NG)</option>
+                    <option value="+254">🇰🇪 +254 (KE)</option>
+                    <option value="+233">🇬🇭 +233 (GH)</option>
+                  </select>
+                  <input id="cf-phone" name="phone" type="tel" required placeholder="951 611 0494"
+                    class="flex-1 bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors" />
+                </div>
+              </div>
+              <div>
+                <label for="cf-email" class="text-xs font-mono uppercase tracking-widest text-faint">Email</label>
+                <input id="cf-email" name="email" type="email" required placeholder="you@business.com"
+                  class="mt-2 w-full bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors" />
+              </div>
+              <div>
+                <label for="cf-message" class="text-xs font-mono uppercase tracking-widest text-faint">Message</label>
+                <textarea id="cf-message" name="message" rows="4" required placeholder="What do you need automated?"
+                  class="mt-2 w-full bg-white/[0.03] border border-line rounded-lg px-4 py-3 text-sm focus:border-primary/60 outline-none transition-colors resize-none"></textarea>
+              </div>
+
+              <button type="submit" id="cf-submit" class="btn btn-primary w-full justify-center px-7 py-3.5 magnetic">
+                <span id="cf-submit-label">Send message</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+
+              <p id="cf-status" class="text-sm text-center min-h-[1.25rem]"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="relative z-10 border-t border-line py-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <span
+          class="w-8 h-8 rounded-full flex items-center justify-center font-display font-semibold text-[11px] border border-line"
+          style="background:linear-gradient(135deg,rgba(1,197,206,.25),rgba(1,109,159,.35));">DMQ</span>
+        <p class="text-xs text-faint font-mono tracking-wide">© <span id="year"></span> Den Mark Quibol</p>
+      </div>
+      <div id="social-links-bottom" class="flex items-center gap-3"></div>
     </div>
-    <div id="social-links-bottom" class="flex items-center gap-3"></div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" onclick="closeLightbox(event)">
+    <div class="close-btn" onclick="closeLightbox(event)"><i class="fa-solid fa-xmark"></i></div>
+    <img id="lightbox-img" src="" alt="Enlarged view" />
   </div>
-</footer>
 
-<!-- LIGHTBOX -->
-<div id="lightbox" onclick="closeLightbox(event)">
-  <div class="close-btn" onclick="closeLightbox(event)"><i class="fa-solid fa-xmark"></i></div>
-  <img id="lightbox-img" src="" alt="Enlarged view" />
-</div>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script>
+    /* =============================================================================
+       SITE CONFIG — same content as before, restructured for the new presentation
+    ============================================================================= */
+    const SITE_CONFIG = {
+      contact: {
+        phone: "+63 951 611 0494",
+        email: "quiboldenmark27@gmail.com",
+        location: "Philippines",
+      },
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script>
-/* =============================================================================
-   SITE CONFIG — same content as before, restructured for the new presentation
-============================================================================= */
-const SITE_CONFIG = {
-  contact: {
-    phone: "+63 951 611 0494",
-    email: "quiboldenmark27@gmail.com",
-    location: "Philippines",
-  },
+      process: [
+        { n: "01", title: "Lead Capture", desc: "Funnels and forms pull cold traffic into the CRM the moment they raise a hand." },
+        { n: "02", title: "Qualification", desc: "Tagging and segmentation sort hot leads from cold ones automatically." },
+        { n: "03", title: "Automation", desc: "SMS, email, and AI chat agents follow up instantly — no manual work." },
+        { n: "04", title: "Booking", desc: "Calendars sync in real time, with reminders that cut no-shows." },
+        { n: "05", title: "Retention", desc: "Review requests and rebooking workflows keep clients coming back." },
+      ],
 
-  process: [
-    { n: "01", title: "Lead Capture", desc: "Funnels and forms pull cold traffic into the CRM the moment they raise a hand." },
-    { n: "02", title: "Qualification", desc: "Tagging and segmentation sort hot leads from cold ones automatically." },
-    { n: "03", title: "Automation", desc: "SMS, email, and AI chat agents follow up instantly — no manual work." },
-    { n: "04", title: "Booking", desc: "Calendars sync in real time, with reminders that cut no-shows." },
-    { n: "05", title: "Retention", desc: "Review requests and rebooking workflows keep clients coming back." },
-  ],
-
-  caseStudies: [
-    {
-      title: "24/7 AI Chat & Webhook Automation System",
-      badge: "Enterprise Automation",
-      eyebrow: "AI CHAT · WEBHOOKS · INTERNAL NOTIFICATIONS · NEWSLETTER",
-      industry: "Government & Housing Authority",
-      description: "The Housing Authority of the City of Asheville needed a way to handle thousands of resident inquiries without overwhelming their staff. I built a comprehensive automation system with a 24/7 AI chatbot that answers common questions and provides links to resources, plus webhooks that capture form submissions and send instant internal notifications to the right team members. I also implemented an email newsletter campaign and smartlists for resident segmentation.",
-      keyFeatures: ["24/7 AI live chat with instant responses", "Webhooks for form submissions", "Internal notification system for staff", "Email newsletter campaign", "Smartlist segmentation", "Automated routing of inquiries"],
-      metric: "24/7",
-      metricLabel: "AI live chat with thousands of happy residents",
-      tech: ["GoHighLevel", "AI Chatbot", "Webhooks", "Email Campaigns", "Smartlists", "Internal Notifications"],
-      mockup: mockupHACA,
-    },
-    {
-      title: "Travel Booking & Payment Automation Pipeline",
-      badge: "Client Automation Build",
-      eyebrow: "LEAD PIPELINE · PAYMENT LINKS · ONBOARDING · NURTURE",
-      industry: "Travel & Culture",
-      description: "A travel company needed a way to manage leads from inquiry to booking without manual chaos. I built a complete automation system with multiple pipeline stages to track leads from submission to payment to onboarding. When a lead submits a form, the owner gets a notification to review the details; after approval, the system sends a payment link automatically, and once payment is confirmed, the lead moves to the next pipeline stage.",
-      keyFeatures: ["Multi-stage lead pipeline", "Automated payment links", "Payment confirmation notifications", "Lead nurturing sequences", "Appointment reminders", "Automated onboarding workflow"],
-      metric: "End-to-End",
-      metricLabel: "full automation from lead to onboarding",
-      tech: ["GoHighLevel", "Pipeline Automation", "Payment Links", "Lead Nurturing", "SMS/Email Sequences", "Calendar Sync"],
-      mockup: mockupTravel,
-    },
-    {
-      title: "Gym Membership Lead Generation System",
-      badge: "Automation System",
-      eyebrow: "LEAD CAPTURE · TRIAL BOOKING · FOLLOW-UP · RETENTION",
-      industry: "Fitness & Gym",
-      description: "A boutique gym was struggling to convert website visitors into trial members. I built a lead generation system with a simple trial booking form, automated SMS/email follow-up sequences, and a smart lead scoring system that prioritizes hot leads. The system captures lead details, sends instant confirmation messages, and triggers a 5-day nurture sequence that educates prospects about the gym's programs.",
-      keyFeatures: ["Instant trial booking system", "Automated confirmation messages", "5-day nurture sequence", "Lead scoring & prioritization", "Member retention workflows", "Review request automation"],
-      metric: "30+",
-      metricLabel: "trial bookings per month (estimated, based on similar builds)",
-      tech: ["GoHighLevel", "Lead Capture", "SMS/Email Sequences", "Lead Scoring", "Calendar Sync"],
-      mockup: mockupFitness,
-    },
-    {
-      title: "Dental Practice Patient Retention & Recall System",
-      badge: "Automation System",
-      eyebrow: "APPOINTMENT REMINDERS · RECALL CAMPAIGNS · REVIEWS",
-      industry: "Dental Practice",
-      description: "A dental practice was struggling with no-shows and patients forgetting their 6-month hygiene visits. I implemented a complete patient retention system that automates appointment reminders (SMS and email), sends recall campaigns for hygiene visits, and collects Google reviews after each appointment — plus a reactivation workflow for patients who haven't visited in over a year.",
-      keyFeatures: ["Automated appointment reminders", "6-month hygiene recall campaigns", "Post-visit review requests", "Patient reactivation sequences", "No-show prevention workflows"],
-      metric: "45+",
-      metricLabel: "5-star reviews collected (estimated, based on similar builds)",
-      tech: ["GoHighLevel", "SMS/Email Automation", "Recall Campaigns", "Review Generation", "Calendar Sync"],
-      mockup: mockupDental,
-    },
-  ],
+      caseStudies: [
+        {
+          title: "24/7 AI Chat & Webhook Automation System",
+          badge: "Enterprise Automation",
+          eyebrow: "AI CHAT · WEBHOOKS · INTERNAL NOTIFICATIONS · NEWSLETTER",
+          industry: "Government & Housing Authority",
+          description: "The Housing Authority of the City of Asheville needed a way to handle thousands of resident inquiries without overwhelming their staff. I built a comprehensive automation system with a 24/7 AI chatbot that answers common questions and provides links to resources, plus webhooks that capture form submissions and send instant internal notifications to the right team members. I also implemented an email newsletter campaign and smartlists for resident segmentation.",
+          keyFeatures: ["24/7 AI live chat with instant responses", "Webhooks for form submissions", "Internal notification system for staff", "Email newsletter campaign", "Smartlist segmentation", "Automated routing of inquiries"],
+          metric: "24/7",
+          metricLabel: "AI live chat with thousands of happy residents",
+          tech: ["GoHighLevel", "AI Chatbot", "Webhooks", "Email Campaigns", "Smartlists", "Internal Notifications"],
+          mockup: mockupHACA,
+        },
+        {
+          title: "Travel Booking & Payment Automation Pipeline",
+          badge: "Client Automation Build",
+          eyebrow: "LEAD PIPELINE · PAYMENT LINKS · ONBOARDING · NURTURE",
+          industry: "Travel & Culture",
+          description: "A travel company needed a way to manage leads from inquiry to booking without manual chaos. I built a complete automation system with multiple pipeline stages to track leads from submission to payment to onboarding. When a lead submits a form, the owner gets a notification to review the details; after approval, the system sends a payment link automatically, and once payment is confirmed, the lead moves to the next pipeline stage.",
+          keyFeatures: ["Multi-stage lead pipeline", "Automated payment links", "Payment confirmation notifications", "Lead nurturing sequences", "Appointment reminders", "Automated onboarding workflow"],
+          metric: "End-to-End",
+          metricLabel: "full automation from lead to onboarding",
+          tech: ["GoHighLevel", "Pipeline Automation", "Payment Links", "Lead Nurturing", "SMS/Email Sequences", "Calendar Sync"],
+          mockup: mockupTravel,
+        },
+        {
+          title: "Gym Membership Lead Generation System",
+          badge: "Automation System",
+          eyebrow: "LEAD CAPTURE · TRIAL BOOKING · FOLLOW-UP · RETENTION",
+          industry: "Fitness & Gym",
+          description: "A boutique gym was struggling to convert website visitors into trial members. I built a lead generation system with a simple trial booking form, automated SMS/email follow-up sequences, and a smart lead scoring system that prioritizes hot leads. The system captures lead details, sends instant confirmation messages, and triggers a 5-day nurture sequence that educates prospects about the gym's programs.",
+          keyFeatures: ["Instant trial booking system", "Automated confirmation messages", "5-day nurture sequence", "Lead scoring & prioritization", "Member retention workflows", "Review request automation"],
+          metric: "30+",
+          metricLabel: "trial bookings per month (estimated, based on similar builds)",
+          tech: ["GoHighLevel", "Lead Capture", "SMS/Email Sequences", "Lead Scoring", "Calendar Sync"],
+          mockup: mockupFitness,
+        },
+        {
+          title: "Dental Practice Patient Retention & Recall System",
+          badge: "Automation System",
+          eyebrow: "APPOINTMENT REMINDERS · RECALL CAMPAIGNS · REVIEWS",
+          industry: "Dental Practice",
+          description: "A dental practice was struggling with no-shows and patients forgetting their 6-month hygiene visits. I implemented a complete patient retention system that automates appointment reminders (SMS and email), sends recall campaigns for hygiene visits, and collects Google reviews after each appointment — plus a reactivation workflow for patients who haven't visited in over a year.",
+          keyFeatures: ["Automated appointment reminders", "6-month hygiene recall campaigns", "Post-visit review requests", "Patient reactivation sequences", "No-show prevention workflows"],
+          metric: "45+",
+          metricLabel: "5-star reviews collected (estimated, based on similar builds)",
+          tech: ["GoHighLevel", "SMS/Email Automation", "Recall Campaigns", "Review Generation", "Calendar Sync"],
+          mockup: mockupDental,
+        },
+      ],
 
 
-  funnelDesign: {
-    desc: "Designed high-converting lead capture funnels that capture prospects, sync data to your CRM, and trigger automated follow-ups — helping businesses close more clients faster.",
-    images: [
-      "funnel-design/funnel-1.png",
-      "funnel-design/funnel-2.png",
-      "funnel-design/funnel-3.png",
-      "funnel-design/funnel-4.png",
-      "funnel-design/funnel-5.png",
-    ],
-  },
+      funnelDesign: {
+        desc: "Designed high-converting lead capture funnels that capture prospects, sync data to your CRM, and trigger automated follow-ups — helping businesses close more clients faster.",
+        images: [
+          "funnel-design/fd1.png",
+          "funnel-design/fd2.png",
+          "funnel-design/fd3.png",
+          "funnel-design/fd4.png",
+          "funnel-design/fd5.png",
+        ],
+      },
 
-  workflowAutomations: [
-    {
-      title: "Chat Widget Workflow",
-      desc: "Implemented automated chat workflows that respond instantly, qualify leads, and guide them to booking — reducing missed opportunities and speeding up client conversion.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeeifUz4Wvh4GgWS8JFmVsiqcSOvLNIp7Prpp__hWfZ2qCRj2hEPPQ4aCBfZNoCwTnYhMdkOTh2jXpcSMxIA03g3FFEAfFjDJqjxwG5sIvrvQsO5WHBdLw8zpnPL3dZ-3jVniYTvD4CgvDwzOGAYZ-kRDHE8Efyb2UsuBxai3qjRdC6bTiynWufLQGqp-s/w331-h464/image%20(1).png",
-    },
-    {
-      title: "New Lead Alert & Internal Notification Automation",
-      desc: "Set up real-time lead alerts for your team, ensuring immediate follow-up and higher chances of closing prospects.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdwXRiT7k1diNblAK1dmv1D9CoAMNYDpBDsaW7w0uVoGppMBIr0UVYk_ryPS5dxBlxpPaGiMzlNnc5JLN_BFreOTIWTfux95Yibg4sQRqfh9bNfc3zGpD3FpE1UM3oeP8vDctnkdIPCHCW5phWlT5Rx4nGrMdXPV6TX00rk7UWhJCPHvj4JwTw1SwkVmST/w337-h500/image%20(2).png",
-    },
-    {
-      title: "Appointment Confirmation & Reminder Automation",
-      desc: "Built automated appointment reminders and confirmations to reduce no-shows and maximize booked appointments.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7jSSO_SiCre05dnDXZabN6hNQDsLphOoQBXsPRqlCACDgTdVYaxEwXXmJseByb6BHfjvRsXQkwFzppIOtd4uchlQFyo-0WjCwWrNd90dgrdoCI7d-ao1ur9uDpaDFDXE9P70BS5RPqvGplPSqSzxVYKY-yyT8XK6rAmsI8qBUsU-iuQfyXvsRgvMI4_-u/w347-h503/image%20(3).png",
-    },
-    {
-      title: "Lead Nurture Automation",
-      desc: "Developed automated lead nurturing sequences that engage prospects, build trust, and convert them into loyal clients — without extra manual work.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRe2lZtgIXbf6s1_UasJrRywTi1KOv1n_krQey3qcN8cQwRZC8iKgq8cSMkwx53kbHc1vRHfiiol2FY2W31Sb-bo9YpmHGfEyTdxRsiQXCZgOy-oILU9mxVIrIS-cA5Ghs1B3sQ5Bqib5PQ9wg_BWIANalAwwbf6dqJKQm8Dv9mZfCMhOyB9Il-U9SMOIP/w359-h554/image%20(4).png",
-    },
-    {
-      title: "Review Request Automation",
-      desc: "Created strategic review automation that strengthens online reputation, encourages client feedback, and attracts new prospects.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMwVZK0qQZqJe5semRNashI4C_dlyLsolD8AfbpTmkiR03k19wxHesjtbhYNoeUBT76d7lJgK1uw5B2CgvP_siYf-RAn2Fx0jrCdJnyIsBTMmd4Nw5qp9PbazS0TNROXUESuSEl2ouTbe5JXYlKvLRwc7cDH5w4zhSj_vDLTBJpJyoZ6d57uZzSzKFpWk6/w355-h406/image%20(5).png",
-    },
-    {
-      title: "AI Agent Conversation Automation",
-      desc: "Developed intelligent AI agents that handle conversations, answer inquiries, qualify leads, and provide instant support — creating seamless customer experiences 24/7.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLW68-a9MZzTNhAj_IGIE7E9jqn2-FhKUSkqUlHm61EkqT6hg92HgqSg6SRTld_fb1UUaKVRUejt8voVid5X9-7eArwQ5Eqb0LpcWuTIz11bUttQYVU7WVcH9pQNnH65ByXF5fNb4YmoMj8EIBvgDYT4Xu0_TA7bgCXKdFEAGbf0RuMesi-TzDkCyhxGp0/w640-h296/AI.png",
-    },
-    {
-      title: "Webhook Automation",
-      desc: "Implemented API and webhook integrations that allow businesses to automate data transfers, trigger workflows, and maintain consistent information across multiple platforms.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY2kEH6Xbv5STdhQjyriCIg2mCMWbLBM6ef2SZ873JqskumSfZHHlWXVMPJMFHXk02n_qdm1rvlOHv8zoPkPx7qqLtEr0GnRXOSqV4eLhn9J5PNWbKQqmDHbI9JjgNNu5MY6hEJUVPqMuLm9zw5-6slsYAZFEbyND5WCfNiqMpDgoOL-7Uek3-r1SHudsL/w584-h640/webh.png",
-    },
-  ],
+      workflowAutomations: [
+        {
+          title: "Chat Widget Workflow",
+          desc: "Implemented automated chat workflows that respond instantly, qualify leads, and guide them to booking — reducing missed opportunities and speeding up client conversion.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeeifUz4Wvh4GgWS8JFmVsiqcSOvLNIp7Prpp__hWfZ2qCRj2hEPPQ4aCBfZNoCwTnYhMdkOTh2jXpcSMxIA03g3FFEAfFjDJqjxwG5sIvrvQsO5WHBdLw8zpnPL3dZ-3jVniYTvD4CgvDwzOGAYZ-kRDHE8Efyb2UsuBxai3qjRdC6bTiynWufLQGqp-s/w331-h464/image%20(1).png",
+        },
+        {
+          title: "New Lead Alert & Internal Notification Automation",
+          desc: "Set up real-time lead alerts for your team, ensuring immediate follow-up and higher chances of closing prospects.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdwXRiT7k1diNblAK1dmv1D9CoAMNYDpBDsaW7w0uVoGppMBIr0UVYk_ryPS5dxBlxpPaGiMzlNnc5JLN_BFreOTIWTfux95Yibg4sQRqfh9bNfc3zGpD3FpE1UM3oeP8vDctnkdIPCHCW5phWlT5Rx4nGrMdXPV6TX00rk7UWhJCPHvj4JwTw1SwkVmST/w337-h500/image%20(2).png",
+        },
+        {
+          title: "Appointment Confirmation & Reminder Automation",
+          desc: "Built automated appointment reminders and confirmations to reduce no-shows and maximize booked appointments.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7jSSO_SiCre05dnDXZabN6hNQDsLphOoQBXsPRqlCACDgTdVYaxEwXXmJseByb6BHfjvRsXQkwFzppIOtd4uchlQFyo-0WjCwWrNd90dgrdoCI7d-ao1ur9uDpaDFDXE9P70BS5RPqvGplPSqSzxVYKY-yyT8XK6rAmsI8qBUsU-iuQfyXvsRgvMI4_-u/w347-h503/image%20(3).png",
+        },
+        {
+          title: "Lead Nurture Automation",
+          desc: "Developed automated lead nurturing sequences that engage prospects, build trust, and convert them into loyal clients — without extra manual work.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRe2lZtgIXbf6s1_UasJrRywTi1KOv1n_krQey3qcN8cQwRZC8iKgq8cSMkwx53kbHc1vRHfiiol2FY2W31Sb-bo9YpmHGfEyTdxRsiQXCZgOy-oILU9mxVIrIS-cA5Ghs1B3sQ5Bqib5PQ9wg_BWIANalAwwbf6dqJKQm8Dv9mZfCMhOyB9Il-U9SMOIP/w359-h554/image%20(4).png",
+        },
+        {
+          title: "Review Request Automation",
+          desc: "Created strategic review automation that strengthens online reputation, encourages client feedback, and attracts new prospects.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMwVZK0qQZqJe5semRNashI4C_dlyLsolD8AfbpTmkiR03k19wxHesjtbhYNoeUBT76d7lJgK1uw5B2CgvP_siYf-RAn2Fx0jrCdJnyIsBTMmd4Nw5qp9PbazS0TNROXUESuSEl2ouTbe5JXYlKvLRwc7cDH5w4zhSj_vDLTBJpJyoZ6d57uZzSzKFpWk6/w355-h406/image%20(5).png",
+        },
+        {
+          title: "AI Agent Conversation Automation",
+          desc: "Developed intelligent AI agents that handle conversations, answer inquiries, qualify leads, and provide instant support — creating seamless customer experiences 24/7.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLW68-a9MZzTNhAj_IGIE7E9jqn2-FhKUSkqUlHm61EkqT6hg92HgqSg6SRTld_fb1UUaKVRUejt8voVid5X9-7eArwQ5Eqb0LpcWuTIz11bUttQYVU7WVcH9pQNnH65ByXF5fNb4YmoMj8EIBvgDYT4Xu0_TA7bgCXKdFEAGbf0RuMesi-TzDkCyhxGp0/w640-h296/AI.png",
+        },
+        {
+          title: "Webhook Automation",
+          desc: "Implemented API and webhook integrations that allow businesses to automate data transfers, trigger workflows, and maintain consistent information across multiple platforms.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY2kEH6Xbv5STdhQjyriCIg2mCMWbLBM6ef2SZ873JqskumSfZHHlWXVMPJMFHXk02n_qdm1rvlOHv8zoPkPx7qqLtEr0GnRXOSqV4eLhn9J5PNWbKQqmDHbI9JjgNNu5MY6hEJUVPqMuLm9zw5-6slsYAZFEbyND5WCfNiqMpDgoOL-7Uek3-r1SHudsL/w584-h640/webh.png",
+        },
+      ],
 
-  emailCampaigns: {
-    desc: "Built structured email nurture sequences that guide leads from initial interest to paying clients — improving engagement and conversion at every stage.",
-    images: [
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw-0b5vK_ppLjblWu1EP7MDJIOrGxTW8tXXSX5vusCaodzCqCHwWku6SPBntklNwRpgKlpS7oKhK_6jK_rEpin2stW79t0AZ57H9IB2LaFNdhOLdHJIBqMi7InGGRj9qy1VF_IXcN7iLx1_Vvsm2uj9Oo2FNBYrQqojxScxtRLpcA2xCniH-h5HjzfrDao/s320/screencapture-firebasestorage-googleapis-v0-b-highlevel-backend-appspot-com-o-location-FzyE7GpMHts9cmTSmka1-emails-69a87da91ed6a58309b70e08-index-html-2026-03-16-09_37_20%20(1).png",
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHupR8mHuxVZOhREmOwMCtDsv3dz4u6Ettz7S3f4cQskVV-ZCXjBOtgOHSTbdchSS6uwQUPczSwSYVhu-L180n9bJ40S_DFNnA6U5tt-x0XQWdMIaKJCbJawbYS34x8b3kwEduI2ET7qJ6B0jyWyJt-0le0tddDFpt4j0mirl65JCmCD6OWQbRpDRMN9sd/w318-h478/b35bbd10-1752-4a2e-a8ab-28a9c7751eaf%20(2).png",
-    ],
-  },
+      emailCampaigns: {
+        desc: "Built structured email nurture sequences that guide leads from initial interest to paying clients — improving engagement and conversion at every stage.",
+        images: [
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw-0b5vK_ppLjblWu1EP7MDJIOrGxTW8tXXSX5vusCaodzCqCHwWku6SPBntklNwRpgKlpS7oKhK_6jK_rEpin2stW79t0AZ57H9IB2LaFNdhOLdHJIBqMi7InGGRj9qy1VF_IXcN7iLx1_Vvsm2uj9Oo2FNBYrQqojxScxtRLpcA2xCniH-h5HjzfrDao/s320/screencapture-firebasestorage-googleapis-v0-b-highlevel-backend-appspot-com-o-location-FzyE7GpMHts9cmTSmka1-emails-69a87da91ed6a58309b70e08-index-html-2026-03-16-09_37_20%20(1).png",
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHupR8mHuxVZOhREmOwMCtDsv3dz4u6Ettz7S3f4cQskVV-ZCXjBOtgOHSTbdchSS6uwQUPczSwSYVhu-L180n9bJ40S_DFNnA6U5tt-x0XQWdMIaKJCbJawbYS34x8b3kwEduI2ET7qJ6B0jyWyJt-0le0tddDFpt4j0mirl65JCmCD6OWQbRpDRMN9sd/w318-h478/b35bbd10-1752-4a2e-a8ab-28a9c7751eaf%20(2).png",
+        ],
+      },
 
-  standaloneItems: [
-    {
-      title: "Contacts Segmentation",
-      desc: "Organized contacts using tagging and behavioral segmentation, enabling personalized follow-ups that drive higher response rates.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvVnM87i8iZ-99dy0-r2GwVUmMAhN8qBsDlqf1hYtxyRZI4eojeb5mzg8_Th66XWrgf2LvvebbPqJLsoLxgZET4_D8LbKdWo-sFxLKuhpnml3RSQPxp26PlPSHis91BKhf4JFFz4bNAovQZ1ghwvvZ9rhbg7WWxx9mZ3Cl7hIiaWbCexCpacq4I81stGb6/s320/image%20(9).png",
-    },
-    {
-      title: "Pipeline Creation",
-      desc: "Built pipelines to manage rebookings, automate follow-ups, and maintain organized workflows — boosting conversion and client retention.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWtqfpW6d_sLunlM3xBH0UeiYxTJXsaVHaMemWOzU4RK6-q8BRWET8i3MLJ4-cUQ7PxXmO8pudI3M0UdUJ9qbYNTJkZ8O6kew8vUPTFyYEIx0jnv8bx-a2G3WgAma7Mra2SruRDb52msgcVGT0Cf5yKwJ-q6wJ1wl5U4U7N1LJO3RPwe150KcesRCEo4sh/w358-h322/image%20(7).png",
-    },
-    {
-      title: "Calendar Set-up for Appointments",
-      desc: "Designed appointment calendars with automated reminders to reduce scheduling errors and no-shows, simplifying booking for clients and teams.",
-      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrh6vhb-LSqBEkp7KvUNBluF1uv9LtE-EHkAX4P5iEhCnxe_YCqEbteYuq7hHa6c5A8WH7QqFK0lGog-Hh7JW6cmRGtDrbdKVFciFNfRTQYULE4Gy0wGaiXERYj6HrP4wS8skOiTGWh0aP0RBcvPAH8Sgd-qqIv1tYPqZu5KrNwKCMEFcSJQR7faaUkdc/w376-h181/image%20(8).png",
-    },
-  ],
+      standaloneItems: [
+        {
+          title: "Contacts Segmentation",
+          desc: "Organized contacts using tagging and behavioral segmentation, enabling personalized follow-ups that drive higher response rates.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvVnM87i8iZ-99dy0-r2GwVUmMAhN8qBsDlqf1hYtxyRZI4eojeb5mzg8_Th66XWrgf2LvvebbPqJLsoLxgZET4_D8LbKdWo-sFxLKuhpnml3RSQPxp26PlPSHis91BKhf4JFFz4bNAovQZ1ghwvvZ9rhbg7WWxx9mZ3Cl7hIiaWbCexCpacq4I81stGb6/s320/image%20(9).png",
+        },
+        {
+          title: "Pipeline Creation",
+          desc: "Built pipelines to manage rebookings, automate follow-ups, and maintain organized workflows — boosting conversion and client retention.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWtqfpW6d_sLunlM3xBH0UeiYxTJXsaVHaMemWOzU4RK6-q8BRWET8i3MLJ4-cUQ7PxXmO8pudI3M0UdUJ9qbYNTJkZ8O6kew8vUPTFyYEIx0jnv8bx-a2G3WgAma7Mra2SruRDb52msgcVGT0Cf5yKwJ-q6wJ1wl5U4U7N1LJO3RPwe150KcesRCEo4sh/w358-h322/image%20(7).png",
+        },
+        {
+          title: "Calendar Set-up for Appointments",
+          desc: "Designed appointment calendars with automated reminders to reduce scheduling errors and no-shows, simplifying booking for clients and teams.",
+          image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrh6vhb-LSqBEkp7KvUNBluF1uv9LtE-EHkAX4P5iEhCnxe_YCqEbteYuq7hHa6c5A8WH7QqFK0lGog-Hh7JW6cmRGtDrbdKVFciFNfRTQYULE4Gy0wGaiXERYj6HrP4wS8skOiTGWh0aP0RBcvPAH8Sgd-qqIv1tYPqZu5KrNwKCMEFcSJQR7faaUkdc/w376-h181/image%20(8).png",
+        },
+      ],
 
-  stats: [
-    { value: "+40", suffix: "%", label: "Lead conversion lift" },
-    { value: "12", suffix: "h", label: "Weekly time saved" },
-    { value: "100", suffix: "%", label: "Hands-free nurture" },
-    { value: "24", suffix: "/7", label: "System uptime" },
-  ],
 
-  social: [
-    { icon: "fa-brands fa-facebook-f", href: "https://www.facebook.com/denmark.quibol", label: "Facebook" },
-    { icon: "fa-brands fa-linkedin-in", href: "https://www.linkedin.com/in/quibol-den-mark-b48445372/", label: "LinkedIn" },
-    { icon: "fa-brands fa-instagram", href: "https://www.instagram.com/dennyy.q/?hl=en", label: "Instagram" },
-    { icon: "fa-solid fa-envelope", href: "mailto:quiboldenmark27@gmail.com", label: "Email" },
-  ],
+      social: [
+        { icon: "fa-brands fa-facebook-f", href: "https://www.facebook.com/denmark.quibol", label: "Facebook" },
+        { icon: "fa-brands fa-linkedin-in", href: "https://www.linkedin.com/in/quibol-den-mark-b48445372/", label: "LinkedIn" },
+        { icon: "fa-brands fa-instagram", href: "https://www.instagram.com/dennyy.q/?hl=en", label: "Instagram" },
+        { icon: "fa-solid fa-envelope", href: "mailto:quiboldenmark27@gmail.com", label: "Email" },
+      ],
 
-  googleForm: {
-    enabled: true,
-    actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSf4oXcw4E8VjNZO4MrL7lksybWXsmtktGT6lky0zXBx1KaVCw/formResponse",
-    fields: {
-      name: "entry.1183867569",
-      phone: "entry.968287010",
-      email: "entry.1942358491",
-      message: "entry.71747253",
-    },
-  },
-};
-
-/* =============================================================================
-   RENDERING
-============================================================================= */
-function bindText(){
-  document.querySelectorAll("[data-bind]").forEach(el=>{
-    const key = el.getAttribute("data-bind");
-    const map = {
-      phone: SITE_CONFIG.contact.phone,
-      email: SITE_CONFIG.contact.email,
-      location: SITE_CONFIG.contact.location + " · Remote",
+      googleForm: {
+        enabled: true,
+        actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSf4oXcw4E8VjNZO4MrL7lksybWXsmtktGT6lky0zXBx1KaVCw/formResponse",
+        fields: {
+          name: "entry.1183867569",
+          phone: "entry.968287010",
+          email: "entry.1942358491",
+          message: "entry.71747253",
+        },
+      },
     };
-    if (map[key] !== undefined) el.textContent = map[key];
-  });
-}
 
-function initToastCycle(){
-  const toasts = [document.getElementById("toast-1"), document.getElementById("toast-2"), document.getElementById("toast-3")].filter(Boolean);
-  if (!toasts.length) return;
-  let i = 0;
-  function cycle(){
-    toasts.forEach(t => t.classList.remove("show"));
-    toasts[i].classList.add("show");
-    i = (i + 1) % toasts.length;
-  }
-  cycle();
-  setInterval(cycle, 2600);
-}
+    /* =============================================================================
+       RENDERING
+    ============================================================================= */
+    function bindText() {
+      document.querySelectorAll("[data-bind]").forEach(el => {
+        const key = el.getAttribute("data-bind");
+        const map = {
+          phone: SITE_CONFIG.contact.phone,
+          email: SITE_CONFIG.contact.email,
+          location: SITE_CONFIG.contact.location + " · Remote",
+        };
+        if (map[key] !== undefined) el.textContent = map[key];
+      });
+    }
 
-function renderProcess(){
-  document.getElementById("process-rail").innerHTML = SITE_CONFIG.process.map((p,i) => `
-    <div class="relative pl-10 lg:pl-0" data-reveal style="transition-delay:${i*0.06}s">
+    function initToastCycle() {
+      const toasts = [document.getElementById("toast-1"), document.getElementById("toast-2"), document.getElementById("toast-3")].filter(Boolean);
+      if (!toasts.length) return;
+      let i = 0;
+      function cycle() {
+        toasts.forEach(t => t.classList.remove("show"));
+        toasts[i].classList.add("show");
+        i = (i + 1) % toasts.length;
+      }
+      cycle();
+      setInterval(cycle, 2600);
+    }
+
+    function renderProcess() {
+      document.getElementById("process-rail").innerHTML = SITE_CONFIG.process.map((p, i) => `
+    <div class="relative pl-10 lg:pl-0" data-reveal style="transition-delay:${i * 0.06}s">
       <div class="lg:flex lg:flex-col lg:items-start">
         <span class="absolute left-0 lg:static w-9 h-9 rounded-full glass flex items-center justify-center font-mono text-[11px] text-primary mb-0 lg:mb-6">${p.n}</span>
         <h3 class="font-display font-semibold text-base mt-0 lg:mt-0">${p.title}</h3>
@@ -658,10 +834,10 @@ function renderProcess(){
       </div>
     </div>
   `).join("");
-}
+    }
 
-function frame(src, label, heightClass){
-  return `
+    function frame(src, label, heightClass) {
+      return `
     <div class="frame card-hover">
       <div class="frame-bar">
         <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
@@ -671,16 +847,17 @@ function frame(src, label, heightClass){
         <img src="${src}" alt="${label}" loading="lazy" class="max-h-full max-w-full object-contain" data-lightbox="${src}" />
       </div>
     </div>`;
-}
+    }
 
-function renderCaseStudies(){
-  document.getElementById("case-studies").innerHTML = SITE_CONFIG.caseStudies.map((c,i) => {
-    const visibleTech = c.tech.slice(0, 3);
-    const extraTech = c.tech.length - visibleTech.length;
-    return `
-    <div class="card rounded-2xl p-6 lg:p-8 card-hover" data-reveal style="transition-delay:${i*0.06}s">
+    function renderCaseStudies() {
+      document.getElementById("case-studies").innerHTML = SITE_CONFIG.caseStudies.map((c, i) => {
+        const visibleTech = c.tech.slice(0, 3);
+        const extraTech = c.tech.length - visibleTech.length;
+        return `
+    <div class="case-slide${i === 0 ? ' is-active' : ''}" data-index="${i}" role="tabpanel" aria-label="${c.title}">
+    <div class="card rounded-2xl p-6 lg:p-8">
       <div class="grid lg:grid-cols-[1fr_1.1fr] gap-8 lg:gap-10 items-center">
-        <div class="${i % 2 === 1 ? 'lg:order-2' : ''}">
+        <div>
           <span class="eyebrow">${c.eyebrow}</span>
           <h3 class="font-display font-semibold text-2xl mt-3 leading-tight">${c.title}</h3>
 
@@ -717,8 +894,8 @@ function renderCaseStudies(){
             </a>
           </div>
         </div>
-        <div class="${i % 2 === 1 ? 'lg:order-1' : ''}">
-          <div class="frame card-hover">
+        <div>
+          <div class="frame">
             <div class="frame-bar">
               <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
               <span class="ml-2 font-mono text-[10px] text-faint truncate">${c.industry}</span>
@@ -728,13 +905,66 @@ function renderCaseStudies(){
         </div>
       </div>
     </div>
+    </div>
   `;
-  }).join("");
-}
+      }).join("");
+      initCaseSlider();
+    }
 
-/* ---- case study mockup panels (signature coded UI previews) ---- */
-function mockupHACA(){
-  return `
+    /* ---- case study pagination (one case study at a time) ---- */
+    function initCaseSlider() {
+      const slides = [...document.querySelectorAll(".case-slide")];
+      const pager = document.getElementById("case-pager");
+      const counter = document.getElementById("case-counter");
+      const root = document.getElementById("case-slider");
+      if (!slides.length || !pager) return;
+      let current = 0;
+
+      pager.innerHTML = SITE_CONFIG.caseStudies.map((c, i) => `
+    <button type="button" role="tab" data-go="${i}" aria-selected="${i === 0}" class="case-tab magnetic${i === 0 ? " active" : ""}">
+      <span class="case-num font-mono">${String(i + 1).padStart(2, "0")}</span>
+      <span class="hidden md:inline">${c.industry}</span>
+    </button>`).join("");
+
+      function go(n, dir) {
+        n = (n + slides.length) % slides.length;
+        if (n === current) return;
+        root.style.setProperty("--dir", (dir ?? (n > current ? 1 : -1)) * 28 + "px");
+        slides[current].classList.remove("is-active");
+        slides[n].classList.add("is-active");
+        current = n;
+        pager.querySelectorAll(".case-tab").forEach((b, i) => {
+          b.classList.toggle("active", i === n);
+          b.setAttribute("aria-selected", i === n ? "true" : "false");
+        });
+        counter.textContent = String(n + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2, "0") + "  ·  " + SITE_CONFIG.caseStudies[n].industry;
+        const top = root.getBoundingClientRect().top;
+        if (top < 80 || top > window.innerHeight * 0.5) window.scrollBy({ top: top - 110, behavior: "smooth" });
+      }
+
+      pager.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) go(+b.dataset.go); });
+      document.querySelectorAll("[data-case-prev]").forEach(b => b.addEventListener("click", () => go(current - 1, -1)));
+      document.querySelectorAll("[data-case-next]").forEach(b => b.addEventListener("click", () => go(current + 1, 1)));
+
+      root.tabIndex = 0;
+      root.addEventListener("keydown", e => {
+        if (e.key === "ArrowRight") go(current + 1, 1);
+        if (e.key === "ArrowLeft") go(current - 1, -1);
+      });
+
+      let sx = 0, sy = 0;
+      root.addEventListener("touchstart", e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+      root.addEventListener("touchend", e => {
+        const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+      }, { passive: true });
+
+      counter.textContent = "01 / " + String(slides.length).padStart(2, "0") + "  ·  " + SITE_CONFIG.caseStudies[0].industry;
+    }
+
+    /* ---- case study mockup panels (signature coded UI previews) ---- */
+    function mockupHACA() {
+      return `
     <div class="mock-chat-header">
       <div class="mock-avatar">H</div>
       <div class="mock-name">HACA AI Assistant</div>
@@ -760,10 +990,10 @@ function mockupHACA(){
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-blue)">100%</div><div class="mock-lbl">Auto-Routed</div></div>
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-purple)">A2P</div><div class="mock-lbl">Compliant</div></div>
     </div>`;
-}
+    }
 
-function mockupTravel(){
-  return `
+    function mockupTravel() {
+      return `
     <div class="mock-eyebrow">Lead Pipeline — End to End</div>
     <div class="mock-pipeline">
       <div class="mock-stage mock-done">Inquiry</div>
@@ -788,10 +1018,10 @@ function mockupTravel(){
       <div class="mock-nurture-item"><span class="mock-arrow-active">→</span><span class="mock-st">Appointment reminder — Day 3</span></div>
       <div class="mock-nurture-item mock-pending"><span>○</span><span class="mock-st">Onboarding form — Day 5</span></div>
     </div>`;
-}
+    }
 
-function mockupFitness(){
-  return `
+    function mockupFitness() {
+      return `
     <div class="mock-eyebrow">New Lead Alert & Scoring</div>
     <div class="mock-lead-alert">
       <div class="mock-score-ring">87</div>
@@ -816,10 +1046,10 @@ function mockupFitness(){
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-purple)">30+</div><div class="mock-lbl">Trial Bookings/mo</div></div>
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-green)">5-day</div><div class="mock-lbl">Nurture Flow</div></div>
     </div>`;
-}
+    }
 
-function mockupDental(){
-  return `
+    function mockupDental() {
+      return `
     <div class="mock-eyebrow">Appointment Confirmation & Recall</div>
 
     <div class="mock-appt-row">
@@ -859,17 +1089,17 @@ function mockupDental(){
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-green)">45+</div><div class="mock-lbl">5-Star Reviews</div></div>
       <div class="mock-metric"><div class="mock-num" style="color:var(--mock-blue)">↓ No-shows</div><div class="mock-lbl">Reduced</div></div>
     </div>`;
-}
+    }
 
-function renderFunnelPanel(){
-  document.getElementById("funnel-desc").textContent = SITE_CONFIG.funnelDesign.desc;
-  document.getElementById("funnel-grid").innerHTML = SITE_CONFIG.funnelDesign.images
-    .map((src,i) => frame(src, `Funnel build ${i+1}`, "h-80 p-3"))
-    .join("");
-}
+    function renderFunnelPanel() {
+      document.getElementById("funnel-desc").textContent = SITE_CONFIG.funnelDesign.desc;
+      document.getElementById("funnel-grid").innerHTML = SITE_CONFIG.funnelDesign.images
+        .map((src, i) => frame(src, `Funnel build ${i + 1}`, "h-80 p-3"))
+        .join("");
+    }
 
-function renderWorkflowsPanel(){
-  document.getElementById("workflows-tab-grid").innerHTML = SITE_CONFIG.workflowAutomations.map(w => `
+    function renderWorkflowsPanel() {
+      document.getElementById("workflows-tab-grid").innerHTML = SITE_CONFIG.workflowAutomations.map(w => `
     <div class="space-y-4">
       ${frame(w.image, w.title, "h-72 p-3")}
       <div>
@@ -878,18 +1108,18 @@ function renderWorkflowsPanel(){
       </div>
     </div>
   `).join("");
-}
+    }
 
-function renderEmailPanel(){
-  document.getElementById("email-desc").textContent = SITE_CONFIG.emailCampaigns.desc;
-  document.getElementById("email-grid").innerHTML = SITE_CONFIG.emailCampaigns.images
-    .map((src,i) => frame(src, `Email sequence ${i+1}`, "h-96 p-3"))
-    .join("");
-}
+    function renderEmailPanel() {
+      document.getElementById("email-desc").textContent = SITE_CONFIG.emailCampaigns.desc;
+      document.getElementById("email-grid").innerHTML = SITE_CONFIG.emailCampaigns.images
+        .map((src, i) => frame(src, `Email sequence ${i + 1}`, "h-96 p-3"))
+        .join("");
+    }
 
-function renderBuilds(){
-  document.getElementById("builds-grid").innerHTML = SITE_CONFIG.standaloneItems.map((item,i) => `
-    <div class="space-y-4" data-reveal style="transition-delay:${i*0.06}s">
+    function renderBuilds() {
+      document.getElementById("builds-grid").innerHTML = SITE_CONFIG.standaloneItems.map((item, i) => `
+    <div class="space-y-4" data-reveal style="transition-delay:${i * 0.06}s">
       ${frame(item.image, item.title, "h-64 p-3")}
       <div>
         <h3 class="font-display font-semibold text-sm mb-1.5">${item.title}</h3>
@@ -897,317 +1127,306 @@ function renderBuilds(){
       </div>
     </div>
   `).join("");
-}
-
-function renderStats(){
-  document.getElementById("stats-grid").innerHTML = SITE_CONFIG.stats.map((s,i) => `
-    <div class="card rounded-2xl p-6 card-hover" data-reveal style="transition-delay:${i*0.05}s">
-      <p class="font-display font-semibold text-4xl lg:text-5xl grad-text">
-        <span class="counter" data-target="${s.value}" data-suffix="${s.suffix}">0${s.suffix}</span>
-      </p>
-      <p class="text-xs font-mono text-faint uppercase mt-3 tracking-widest">${s.label}</p>
-    </div>
-  `).join("");
-}
+    }
 
 
-function renderSocial(){
-  const html = SITE_CONFIG.social.map(s => `
+    function renderSocial() {
+      const html = SITE_CONFIG.social.map(s => `
     <a href="${s.href}" aria-label="${s.label}" target="_blank" rel="noopener noreferrer"
        class="w-9 h-9 rounded-full glass flex items-center justify-center text-muted hover:text-ink transition-colors magnetic">
       <i class="${s.icon} text-xs"></i>
     </a>
   `).join("");
-  ["social-links-hero","social-links-bottom"].forEach(id=>{
-    const el = document.getElementById(id);
-    if (el) el.innerHTML = html;
-  });
-}
-
-/* =============================================================================
-   LIGHTBOX
-============================================================================= */
-function initLightbox(){
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
-  document.addEventListener('click', (e)=>{
-    const img = e.target.closest('[data-lightbox]');
-    if (img){
-      e.preventDefault();
-      lightboxImg.src = img.getAttribute('data-lightbox');
-      lightbox.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-  });
-}
-function closeLightbox(e){
-  e.stopPropagation();
-  document.getElementById('lightbox').classList.remove('open');
-  document.body.style.overflow = '';
-}
-document.addEventListener('keydown', (e)=>{
-  if (e.key === 'Escape'){
-    const lb = document.getElementById('lightbox');
-    if (lb.classList.contains('open')){ lb.classList.remove('open'); document.body.style.overflow=''; }
-  }
-});
-
-/* =============================================================================
-   MOBILE MENU
-============================================================================= */
-function initMobileMenu(){
-  const btn = document.getElementById("menu-toggle");
-  const menu = document.getElementById("mobile-menu");
-  btn.addEventListener("click", ()=>{
-    const open = menu.classList.toggle("open");
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.innerHTML = open ? '<i class="fa-solid fa-xmark text-xs"></i>' : '<i class="fa-solid fa-bars text-xs"></i>';
-  });
-  menu.querySelectorAll("a").forEach(a=>a.addEventListener("click", ()=>{
-    menu.classList.remove("open");
-    btn.setAttribute("aria-expanded","false");
-    btn.innerHTML = '<i class="fa-solid fa-bars text-xs"></i>';
-  }));
-}
-
-/* =============================================================================
-   NAVBAR SHRINK + SCROLL PROGRESS
-============================================================================= */
-function initScrollUI(){
-  const nav = document.getElementById("navbar");
-  const progress = document.getElementById("progress");
-  window.addEventListener("scroll", ()=>{
-    nav.classList.toggle("scrolled", window.scrollY > 40);
-    const h = document.documentElement;
-    const pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
-    progress.style.width = pct + "%";
-  }, { passive:true });
-}
-
-/* =============================================================================
-   SCROLL REVEAL
-============================================================================= */
-function initScrollReveal(){
-  const items = document.querySelectorAll("[data-reveal]");
-  const observer = new IntersectionObserver((entries)=>{
-    entries.forEach(entry=>{
-      if (entry.isIntersecting){
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold:0.15 });
-  items.forEach(el=>observer.observe(el));
-}
-
-/* =============================================================================
-   ANIMATED COUNTERS
-============================================================================= */
-function initCounters(){
-  const counters = document.querySelectorAll(".counter");
-  const observer = new IntersectionObserver((entries)=>{
-    entries.forEach(entry=>{
-      if (!entry.isIntersecting) return;
-      const el = entry.target;
-      const target = parseFloat(el.getAttribute("data-target"));
-      const prefix = el.getAttribute("data-prefix") || "";
-      const suffix = el.getAttribute("data-suffix") || "";
-      const duration = 1400;
-      const start = performance.now();
-      function tick(now){
-        const p = Math.min(1, (now - start) / duration);
-        const eased = 1 - Math.pow(1 - p, 3);
-        const val = Math.round(target * eased);
-        el.textContent = prefix + val + suffix;
-        if (p < 1) requestAnimationFrame(tick);
-      }
-      requestAnimationFrame(tick);
-      observer.unobserve(el);
-    });
-  }, { threshold:0.4 });
-  counters.forEach(c=>observer.observe(c));
-}
-
-/* =============================================================================
-   CUSTOM CURSOR
-============================================================================= */
-function initCursor(){
-  if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
-  document.body.classList.add("has-cursor");
-  const dot = document.getElementById("cursor-dot");
-  const ring = document.getElementById("cursor-ring");
-  let mx=0,my=0, rx=0,ry=0;
-  window.addEventListener("mousemove",(e)=>{
-    mx=e.clientX; my=e.clientY;
-    dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%,-50%)`;
-  });
-  function raf(){
-    rx += (mx-rx)*0.18; ry += (my-ry)*0.18;
-    ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`;
-    requestAnimationFrame(raf);
-  }
-  raf();
-
-  document.addEventListener("mousedown", ()=>ring.classList.add("click"));
-  document.addEventListener("mouseup", ()=>ring.classList.remove("click"));
-
-  document.querySelectorAll("a, button, .card-hover, input, textarea, select").forEach(el=>{
-    el.addEventListener("mouseenter", ()=>ring.classList.add("grow"));
-    el.addEventListener("mouseleave", ()=>ring.classList.remove("grow"));
-  });
-}
-
-/* =============================================================================
-   MAGNETIC BUTTONS
-============================================================================= */
-function initMagnetic(){
-  if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
-  document.querySelectorAll(".magnetic").forEach(el=>{
-    el.addEventListener("mousemove",(e)=>{
-      const r = el.getBoundingClientRect();
-      const x = e.clientX - r.left - r.width/2;
-      const y = e.clientY - r.top - r.height/2;
-      el.style.transform = `translate(${x*0.18}px, ${y*0.3}px)`;
-    });
-    el.addEventListener("mouseleave", ()=>{ el.style.transform = "translate(0,0)"; });
-  });
-}
-
-/* =============================================================================
-   MOUSE SPOTLIGHT
-============================================================================= */
-function initSpotlight(){
-  const spot = document.getElementById("spotlight");
-  window.addEventListener("mousemove",(e)=>{
-    spot.style.setProperty("--x", e.clientX + "px");
-    spot.style.setProperty("--y", e.clientY + "px");
-    spot.style.opacity = "1";
-  });
-  document.addEventListener("mouseleave", ()=> spot.style.opacity = "0");
-}
-
-/* =============================================================================
-   LENIS SMOOTH SCROLL
-============================================================================= */
-function initLenis(){
-  if (typeof Lenis === "undefined") return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const lenis = new Lenis({ duration: 1.1, smoothWheel: true });
-  function raf(time){ lenis.raf(time); requestAnimationFrame(raf); }
-  requestAnimationFrame(raf);
-}
-
-/* =============================================================================
-   CONTACT FORM
-============================================================================= */
-function initContactForm(){
-  const form = document.getElementById("contact-form");
-  const status = document.getElementById("cf-status");
-  const submitBtn = document.getElementById("cf-submit");
-  const submitLabel = document.getElementById("cf-submit-label");
-
-  form.addEventListener("submit", async (e)=>{
-    e.preventDefault();
-    const countryCode = document.getElementById("cf-country-code").value;
-    const phoneNumber = document.getElementById("cf-phone").value.trim();
-    const data = {
-      name: document.getElementById("cf-name").value.trim(),
-      phone: countryCode + phoneNumber,
-      email: document.getElementById("cf-email").value.trim(),
-      message: document.getElementById("cf-message").value.trim(),
-    };
-
-    if (!data.name || !data.phone || !data.email || !data.message){
-      status.textContent = "Please fill in all fields.";
-      status.className = "text-sm text-center min-h-[1.25rem] text-red-400";
-      return;
+      ["social-links-hero", "social-links-bottom"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = html;
+      });
     }
 
-    submitBtn.disabled = true;
-    submitLabel.textContent = "Sending...";
-    status.textContent = "";
-    status.className = "text-sm text-center min-h-[1.25rem] text-muted";
-
-    try{
-      if (SITE_CONFIG.googleForm.enabled && SITE_CONFIG.googleForm.actionUrl){
-        const formData = new FormData();
-        formData.append(SITE_CONFIG.googleForm.fields.name, data.name);
-        formData.append(SITE_CONFIG.googleForm.fields.phone, data.phone);
-        formData.append(SITE_CONFIG.googleForm.fields.email, data.email);
-        formData.append(SITE_CONFIG.googleForm.fields.message, data.message);
-
-        await fetch(SITE_CONFIG.googleForm.actionUrl, { method:"POST", mode:"no-cors", body:formData });
-
-        status.textContent = "Message sent — I'll reply within 24 hours.";
-        status.className = "text-sm text-center min-h-[1.25rem] text-primary";
-        form.reset();
-        submitLabel.textContent = "Send message";
-        submitBtn.disabled = false;
-        return;
-      }
-      const subject = encodeURIComponent("New inquiry from website");
-      const body = encodeURIComponent(`Name: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email}\n\n${data.message}`);
-      window.location.href = `mailto:${SITE_CONFIG.contact.email}?subject=${subject}&body=${body}`;
-      status.textContent = "Opening your email client...";
-      status.className = "text-sm text-center min-h-[1.25rem] text-muted";
-      submitLabel.textContent = "Send message";
-      submitBtn.disabled = false;
-    } catch(err){
-      console.error("Form submission error:", err);
-      status.textContent = "Something went wrong — please email me directly.";
-      status.className = "text-sm text-center min-h-[1.25rem] text-red-400";
-      submitLabel.textContent = "Send message";
-      submitBtn.disabled = false;
+    /* =============================================================================
+       LIGHTBOX
+    ============================================================================= */
+    function initLightbox() {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      document.addEventListener('click', (e) => {
+        const img = e.target.closest('[data-lightbox]');
+        if (img) {
+          e.preventDefault();
+          lightboxImg.src = img.getAttribute('data-lightbox');
+          lightbox.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+      });
     }
-  });
-}
+    function closeLightbox(e) {
+      e.stopPropagation();
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const lb = document.getElementById('lightbox');
+        if (lb.classList.contains('open')) { lb.classList.remove('open'); document.body.style.overflow = ''; }
+      }
+    });
 
-/* =============================================================================
-   LOADER
-============================================================================= */
-function initLoader(){
-  const loader = document.getElementById("loader");
-  document.body.style.overflow = "hidden";
-  setTimeout(()=>{
-    loader.classList.add("hide");
-    document.body.style.overflow = "";
-  }, 1600);
-}
+    /* =============================================================================
+       MOBILE MENU
+    ============================================================================= */
+    function initMobileMenu() {
+      const btn = document.getElementById("menu-toggle");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        const open = menu.classList.toggle("open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.innerHTML = open ? '<i class="fa-solid fa-xmark text-xs"></i>' : '<i class="fa-solid fa-bars text-xs"></i>';
+      });
+      menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+        menu.classList.remove("open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.innerHTML = '<i class="fa-solid fa-bars text-xs"></i>';
+      }));
+    }
 
-function initYear(){
-  const y = document.getElementById("year");
-  if (y) y.textContent = new Date().getFullYear();
-}
+    /* =============================================================================
+       NAVBAR SHRINK + SCROLL PROGRESS
+    ============================================================================= */
+    function initScrollUI() {
+      const nav = document.getElementById("navbar");
+      const progress = document.getElementById("progress");
+      window.addEventListener("scroll", () => {
+        nav.classList.toggle("scrolled", window.scrollY > 40);
+        const h = document.documentElement;
+        const pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+        progress.style.width = pct + "%";
+      }, { passive: true });
+    }
 
-/* =============================================================================
-   INIT
-============================================================================= */
-document.addEventListener("DOMContentLoaded", ()=>{
-  bindText();
-  renderProcess();
-  renderCaseStudies();
-  renderFunnelPanel();
-  renderWorkflowsPanel();
-  renderEmailPanel();
-  renderBuilds();
-  renderStats();
-  renderSocial();
-  initYear();
+    /* =============================================================================
+       SCROLL REVEAL
+    ============================================================================= */
+    function initScrollReveal() {
+      const items = document.querySelectorAll("[data-reveal]");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      items.forEach(el => observer.observe(el));
+    }
 
-  initLoader();
-  initLightbox();
-  initMobileMenu();
-  initScrollUI();
-  initScrollReveal();
-  initCounters();
-  initCursor();
-  initMagnetic();
-  initSpotlight();
-  initLenis();
-  initToastCycle();
-  initContactForm();
-});
-</script>
+    /* =============================================================================
+       ANIMATED COUNTERS
+    ============================================================================= */
+    function initCounters() {
+      const counters = document.querySelectorAll(".counter");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = parseFloat(el.getAttribute("data-target"));
+          const prefix = el.getAttribute("data-prefix") || "";
+          const suffix = el.getAttribute("data-suffix") || "";
+          const duration = 1400;
+          const start = performance.now();
+          function tick(now) {
+            const p = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const val = Math.round(target * eased);
+            el.textContent = prefix + val + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+          observer.unobserve(el);
+        });
+      }, { threshold: 0.4 });
+      counters.forEach(c => observer.observe(c));
+    }
+
+    /* =============================================================================
+       CUSTOM CURSOR
+    ============================================================================= */
+    function initCursor() {
+      if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
+      document.body.classList.add("has-cursor");
+      const dot = document.getElementById("cursor-dot");
+      const ring = document.getElementById("cursor-ring");
+      let mx = 0, my = 0, rx = 0, ry = 0;
+      window.addEventListener("mousemove", (e) => {
+        mx = e.clientX; my = e.clientY;
+        dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%,-50%)`;
+      });
+      function raf() {
+        rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18;
+        ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`;
+        requestAnimationFrame(raf);
+      }
+      raf();
+
+      document.addEventListener("mousedown", () => ring.classList.add("click"));
+      document.addEventListener("mouseup", () => ring.classList.remove("click"));
+
+      document.querySelectorAll("a, button, .card-hover, input, textarea, select").forEach(el => {
+        el.addEventListener("mouseenter", () => ring.classList.add("grow"));
+        el.addEventListener("mouseleave", () => ring.classList.remove("grow"));
+      });
+    }
+
+    /* =============================================================================
+       MAGNETIC BUTTONS
+    ============================================================================= */
+    function initMagnetic() {
+      if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
+      document.querySelectorAll(".magnetic").forEach(el => {
+        el.addEventListener("mousemove", (e) => {
+          const r = el.getBoundingClientRect();
+          const x = e.clientX - r.left - r.width / 2;
+          const y = e.clientY - r.top - r.height / 2;
+          el.style.transform = `translate(${x * 0.18}px, ${y * 0.3}px)`;
+        });
+        el.addEventListener("mouseleave", () => { el.style.transform = "translate(0,0)"; });
+      });
+    }
+
+    /* =============================================================================
+       MOUSE SPOTLIGHT
+    ============================================================================= */
+    function initSpotlight() {
+      const spot = document.getElementById("spotlight");
+      window.addEventListener("mousemove", (e) => {
+        spot.style.setProperty("--x", e.clientX + "px");
+        spot.style.setProperty("--y", e.clientY + "px");
+        spot.style.opacity = "1";
+      });
+      document.addEventListener("mouseleave", () => spot.style.opacity = "0");
+    }
+
+    /* =============================================================================
+       LENIS SMOOTH SCROLL
+    ============================================================================= */
+    function initLenis() {
+      if (typeof Lenis === "undefined") return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+      function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+
+    /* =============================================================================
+       CONTACT FORM
+    ============================================================================= */
+    function initContactForm() {
+      const form = document.getElementById("contact-form");
+      const status = document.getElementById("cf-status");
+      const submitBtn = document.getElementById("cf-submit");
+      const submitLabel = document.getElementById("cf-submit-label");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const countryCode = document.getElementById("cf-country-code").value;
+        const phoneNumber = document.getElementById("cf-phone").value.trim();
+        const data = {
+          name: document.getElementById("cf-name").value.trim(),
+          phone: countryCode + phoneNumber,
+          email: document.getElementById("cf-email").value.trim(),
+          message: document.getElementById("cf-message").value.trim(),
+        };
+
+        if (!data.name || !data.phone || !data.email || !data.message) {
+          status.textContent = "Please fill in all fields.";
+          status.className = "text-sm text-center min-h-[1.25rem] text-red-400";
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitLabel.textContent = "Sending...";
+        status.textContent = "";
+        status.className = "text-sm text-center min-h-[1.25rem] text-muted";
+
+        try {
+          if (SITE_CONFIG.googleForm.enabled && SITE_CONFIG.googleForm.actionUrl) {
+            const formData = new FormData();
+            formData.append(SITE_CONFIG.googleForm.fields.name, data.name);
+            formData.append(SITE_CONFIG.googleForm.fields.phone, data.phone);
+            formData.append(SITE_CONFIG.googleForm.fields.email, data.email);
+            formData.append(SITE_CONFIG.googleForm.fields.message, data.message);
+
+            await fetch(SITE_CONFIG.googleForm.actionUrl, { method: "POST", mode: "no-cors", body: formData });
+
+            status.textContent = "Message sent — I'll reply within 24 hours.";
+            status.className = "text-sm text-center min-h-[1.25rem] text-primary";
+            form.reset();
+            submitLabel.textContent = "Send message";
+            submitBtn.disabled = false;
+            return;
+          }
+          const subject = encodeURIComponent("New inquiry from website");
+          const body = encodeURIComponent(`Name: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email}\n\n${data.message}`);
+          window.location.href = `mailto:${SITE_CONFIG.contact.email}?subject=${subject}&body=${body}`;
+          status.textContent = "Opening your email client...";
+          status.className = "text-sm text-center min-h-[1.25rem] text-muted";
+          submitLabel.textContent = "Send message";
+          submitBtn.disabled = false;
+        } catch (err) {
+          console.error("Form submission error:", err);
+          status.textContent = "Something went wrong — please email me directly.";
+          status.className = "text-sm text-center min-h-[1.25rem] text-red-400";
+          submitLabel.textContent = "Send message";
+          submitBtn.disabled = false;
+        }
+      });
+    }
+
+    /* =============================================================================
+       LOADER
+    ============================================================================= */
+    function initLoader() {
+      const loader = document.getElementById("loader");
+      document.body.style.overflow = "hidden";
+      setTimeout(() => {
+        loader.classList.add("hide");
+        document.body.style.overflow = "";
+      }, 1600);
+    }
+
+    function initYear() {
+      const y = document.getElementById("year");
+      if (y) y.textContent = new Date().getFullYear();
+    }
+
+    /* =============================================================================
+       INIT
+    ============================================================================= */
+    document.addEventListener("DOMContentLoaded", () => {
+      bindText();
+      renderProcess();
+      renderCaseStudies();
+      renderFunnelPanel();
+      renderWorkflowsPanel();
+      renderEmailPanel();
+      renderBuilds();
+      renderSocial();
+      initYear();
+
+      initLoader();
+      initLightbox();
+      initMobileMenu();
+      initScrollUI();
+      initScrollReveal();
+      initCounters();
+      initCursor();
+      initMagnetic();
+      initSpotlight();
+      initLenis();
+      initToastCycle();
+      initContactForm();
+    });
+  </script>
 
 </body>
+
 </html>
